@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Lightweight GTK music player and manager"
 homepage="https://pragha-music-player.github.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,15 +8,18 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=pragha
 version=1.3.4
 release=1
-source="https://github.com/pragha-music-player/$name/releases/download/v$version/$name-$version.tar.bz2"
+source="https://github.com/${name}-music-player/${name}/releases/download/v${version}/${name}-${version}.tar.bz2"
 
 build() {
-	cd $name-$version
-	sed -i 's|(datadir)/appdata|(datadir)/metainfo|' data/Makefile.am
-	sed -i 's|(datadir)/appdata|(datadir)/metainfo|' data/Makefile.in
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
 
-	./configure --prefix=/usr
-	sed -i -e 's/ -shared / -Wl,-O1,--as-needed\0/g' libtool
-	make
-	make DESTDIR=$PKG install
+    sed 's|(datadir)/appdata|(datadir)/metainfo|' -i \
+        data/Makefile.am \
+        data/Makefile.in
+
+    ./configure --prefix=/usr
+
+    make
+    make DESTDIR="${PKG}" install
 }
