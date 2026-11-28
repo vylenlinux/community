@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Command line utilities to convert Microsoft Word documents."
 homepage="https://wvware.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,23 +8,24 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=wv
 version=1.2.9
 release=1
-source="$name-$version.tar.gz::https://github.com/AbiWord/wv/archive/refs/tags/$name-1-2-9.tar.gz
-	format_security.patch"
+
+_version="$(printf '%s' "${version}" | tr '.' '-')"
+
+source="https://github.com/AbiWord/${name}/archive/${name}-${_version}/${name}-${version}.tar.gz
+    format_security.patch"
 
 build() {
-	cd $name-$name-1-2-9
+    # shellcheck disable=SC2164
+    cd "${name}-${name}-${_version}"
+    patch -Np1 -i "${SRC}/format_security.patch"
 
-	# fix build
-	patch -Np1 -i $SRC/format_security.patch	
-	touch AUTHORS ChangeLog
+    touch AUTHORS ChangeLog
+    autoreconf -fi
 
-	autoreconf -fi
-	./configure --prefix=/usr \
-	    --sysconfdir=/etc \
-	    --localstatedir=/var \
-	    --mandir=/usr/share/man \
-	    --disable-static
-	sed -i -e 's/ -shared / -Wl,-O1,--as-needed\0/g' libtool
-	make
-	make DESTDIR=$PKG install
+    ./configure \
+        --prefix=/usr \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
