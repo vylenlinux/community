@@ -1,6 +1,9 @@
 name = "netsurf"
-provider = "ftp"
+provider = "github"
 
-[ftp]
-url = "https://download.netsurf-browser.org/%(name)/releases/source-full/"
-filename = "%(name)-all-%(version).tar.gz"
+[source]
+owner = "%(name)-browser"
+repo = "%(name)"
+
+[version.normalize]
+strip_prefix = "release/"
