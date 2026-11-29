@@ -6,7 +6,7 @@ homepage="http://www.sbcl.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sbcl
-version=2.6.10
+version=2.6.11
 release=1
 
 source="${name}-${version}.tar.bz2::https://sourceforge.net/projects/${name}/files/${name}/${version}/${name}-${version}-source.tar.bz2
@@ -16,7 +16,7 @@ source="${name}-${version}.tar.bz2::https://sourceforge.net/projects/${name}/fil
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
-    export GNUMAKE="make"
+    export GNUMAKE=make
 
     export CFLAGS="${CFLAGS} \
         -D_GNU_SOURCE \
@@ -29,31 +29,33 @@ build() {
     unset LDFLAGS \
         MAKEFLAGS
 
-    sh make.sh "sh ../sbcl-*-linux/run-sbcl.sh \
+    sh make.sh "sh ../${name}-*-linux/run-${name}.sh \
         --no-sysinit \
         --no-userinit \
         --disable-debugger \
     " \
         --prefix=/usr \
-        --without-sb-test \
         --with-sb-core-compression
 
-    make -C ./doc/manual info
+    make -C doc/manual info
 
     # cannot have both SBCL_HOME and INSTALL_ROOT
-    SBCL_HOME="" INSTALL_ROOT="${PKG}/usr" sh install.sh
+    export SBCL_HOME=""
+    export INSTALL_ROOT="${PKG}/usr"
 
-    src/runtime/sbcl \
-        --core output/sbcl.core \
+    ./install.sh
+
+    "src/runtime/${name}" \
+        --core "output/${name}.core" \
         --script "${SRC}/fixes.lisp"
 
-    mv sbcl-new.core "${PKG}/usr/lib/sbcl/sbcl.core"
+    mv "${name}-new.core" "${PKG}/usr/lib/${name}/${name}.core"
 
     # sources
-    mkdir -p "${PKG}/usr/share/sbcl-source"
+    mkdir -p "${PKG}/usr/share/${name}-source"
 
-    cp -R src -t "${PKG}/usr/share/sbcl-source/"
-    cp -R contrib -t "${PKG}/usr/share/sbcl-source/"
+    cp -R src -t "${PKG}/usr/share/${name}-source/"
+    cp -R contrib -t "${PKG}/usr/share/${name}-source/"
 
     # drop unwanted files
     find "${PKG}" \( \
@@ -61,7 +63,7 @@ build() {
         -name .cvsignore \
     \) -delete
 
-    find "${PKG}/usr/share/sbcl-source" -type f \( \
+    find "${PKG}/usr/share/${name}-source" -type f \( \
         -name \*.fasl -o \
         -name \*.o -o \
         -name \*.log -o \
@@ -69,5 +71,5 @@ build() {
         -name a.out \
     \) -delete
 
-    rm -f "${PKG}/usr/share/sbcl-source/src/runtime/${name}"
+    rm -f "${PKG}/usr/share/${name}-source/src/runtime/${name}"
 }

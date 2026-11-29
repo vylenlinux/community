@@ -222,6 +222,7 @@ drwxr-xr-x root/root    usr/share/sbcl-source/contrib/sb-manual/doc/
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/doc/threading.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/doc/timers.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/docstring.lisp
+-rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/integration.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/late.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/make-pax-docs.lisp
 -rwxr-xr-x root/root    usr/share/sbcl-source/contrib/sb-manual/make-pax-docs.sh
@@ -229,8 +230,10 @@ drwxr-xr-x root/root    usr/share/sbcl-source/contrib/sb-manual/doc/
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/markdown.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/package.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/pax.lisp
+-rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/plain-text.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/sb-manual.asd
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/sb-manual.texinfo
+-rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/test.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-manual/texinfo.lisp
 drwxr-xr-x root/root    usr/share/sbcl-source/contrib/sb-md5/
 -rw-r--r-- root/root    usr/share/sbcl-source/contrib/sb-md5/COPYING
@@ -848,7 +851,6 @@ drwxr-xr-x root/root    usr/share/sbcl-source/src/compiler/generic/
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/generic/vm-typetran.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/globaldb.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/gtn.lisp
--rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/info-vector.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/int-sset.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/integer-tran.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/ir1-translators.lisp
@@ -923,6 +925,7 @@ drwxr-xr-x root/root    usr/share/sbcl-source/src/compiler/mips/
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/node.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/pack-iterative.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/pack.lisp
+-rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/packed-info.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/parse-lambda-list.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/perfect-hash.lisp
 -rw-r--r-- root/root    usr/share/sbcl-source/src/compiler/policies.lisp
