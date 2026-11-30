@@ -9,4 +9,4 @@ libvirt-python
 python3-certifi
 python3-requests
 spice-gtk
-vte3
+vte
