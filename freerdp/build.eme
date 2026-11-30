@@ -6,7 +6,7 @@ homepage="https://www.freerdp.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=freerdp
-version=3.33.1
+version=3.34.0
 release=1
 source="https://github.com/${name}/${name}/archive/${version}/${name}-${version}.tar.gz"
 
@@ -19,13 +19,15 @@ build() {
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCHANNEL_URBDRC_CLIENT=ON \
         -DCMAKE_SKIP_INSTALL_RPATH=ON \
+        \
         -DPROXY_PLUGINDIR="/usr/lib/${name}/server/proxy/plugins" \
+        \
         -DRDTK_FORCE_STATIC_BUILD=ON \
         -DUWAC_FORCE_STATIC_BUILD=ON \
+        \
         -DWITH_ALSA=ON \
         -DWITH_BINARY_VERSIONING=ON \
         -DWITH_CHANNELS=ON \
-        -DWITH_CLIENT_CHANNELS=ON \
         -DWITH_CUPS=ON \
         -DWITH_DSP_FFMPEG=ON \
         -DWITH_FFMPEG=ON \
@@ -42,11 +44,15 @@ build() {
         -DWITH_VERBOSE_WINPR_ASSERT=OFF \
         -DWITH_WINPR_TOOLS=ON \
         -DWITH_X11=ON \
+        \
+        -DWITH_CLIENT_CHANNELS=ON \
+        -DWITH_CLIENT_SDL3=OFF \
+        -DWITH_CLIENT_SDL2=ON \
+        \
         -DWINPR_UTILS_IMAGE_PNG=ON \
         -DWINPR_UTILS_IMAGE_JPEG=ON \
         -DWINPR_UTILS_IMAGE_WEBP=ON \
-        -DWITH_CLIENT_SDL3=OFF \
-        -DWITH_CLIENT_SDL2=ON \
+        \
         -Wno-author
 
     cmake --build build

@@ -66,6 +66,7 @@ drwxr-xr-x root/root    usr/include/freerdp3/freerdp/client/
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/file.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/geometry.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/location.h
+-rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/monitor.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/printer.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/rail.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/rdpdr.h
@@ -78,9 +79,11 @@ drwxr-xr-x root/root    usr/include/freerdp3/freerdp/client/
 drwxr-xr-x root/root    usr/include/freerdp3/freerdp/client/utils/
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/utils/smartcard_cli.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/video.h
+-rw-r--r-- root/root    usr/include/freerdp3/freerdp/client/window_info_service.h
 drwxr-xr-x root/root    usr/include/freerdp3/freerdp/codec/
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/audio.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/av1.h
+-rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/av2.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/bitmap.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/bulk.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/codec/clear.h
@@ -218,6 +221,7 @@ drwxr-xr-x root/root    usr/include/freerdp3/freerdp/utils/
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/utils/warnings.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/version.h
 -rw-r--r-- root/root    usr/include/freerdp3/freerdp/window.h
+-rw-r--r-- root/root    usr/include/freerdp3/freerdp/wts_services.h
 drwxr-xr-x root/root    usr/include/winpr3/
 drwxr-xr-x root/root    usr/include/winpr3/winpr/
 -rw-r--r-- root/root    usr/include/winpr3/winpr/Pathcch.h
@@ -233,10 +237,12 @@ drwxr-xr-x root/root    usr/include/winpr3/winpr/
 -rw-r--r-- root/root    usr/include/winpr3/winpr/clipboard.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/cmdline.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/collections.h
+-rw-r--r-- root/root    usr/include/winpr3/winpr/com.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/comm.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/config-readers.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/config.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/cred.h
+-rw-r--r-- root/root    usr/include/winpr3/winpr/credssp.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/crt.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/crypto.h
 -rw-r--r-- root/root    usr/include/winpr3/winpr/custom-crypto.h
@@ -343,29 +349,29 @@ drwxr-xr-x root/root    usr/lib/freerdp/server/proxy/plugins/
 -rwxr-xr-x root/root    usr/lib/freerdp/server/proxy/plugins/libproxy-demo-plugin.so
 -rwxr-xr-x root/root    usr/lib/freerdp/server/proxy/plugins/libproxy-dyn-channel-dump-plugin.so
 lrwxrwxrwx root/root    usr/lib/libfreerdp-client3.so -> libfreerdp-client3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp-client3.so.3 -> libfreerdp-client3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp-client3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp-client3.so.3 -> libfreerdp-client3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp-client3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libfreerdp-server-proxy3.so -> libfreerdp-server-proxy3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp-server-proxy3.so.3 -> libfreerdp-server-proxy3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp-server-proxy3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp-server-proxy3.so.3 -> libfreerdp-server-proxy3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp-server-proxy3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libfreerdp-server3.so -> libfreerdp-server3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp-server3.so.3 -> libfreerdp-server3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp-server3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp-server3.so.3 -> libfreerdp-server3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp-server3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow-subsystem3.so -> libfreerdp-shadow-subsystem3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow-subsystem3.so.3 -> libfreerdp-shadow-subsystem3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp-shadow-subsystem3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow-subsystem3.so.3 -> libfreerdp-shadow-subsystem3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp-shadow-subsystem3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow3.so -> libfreerdp-shadow3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow3.so.3 -> libfreerdp-shadow3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp-shadow3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp-shadow3.so.3 -> libfreerdp-shadow3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp-shadow3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libfreerdp3.so -> libfreerdp3.so.3
-lrwxrwxrwx root/root    usr/lib/libfreerdp3.so.3 -> libfreerdp3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libfreerdp3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libfreerdp3.so.3 -> libfreerdp3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libfreerdp3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libwinpr-tools3.so -> libwinpr-tools3.so.3
-lrwxrwxrwx root/root    usr/lib/libwinpr-tools3.so.3 -> libwinpr-tools3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libwinpr-tools3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libwinpr-tools3.so.3 -> libwinpr-tools3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libwinpr-tools3.so.3.34.0
 lrwxrwxrwx root/root    usr/lib/libwinpr3.so -> libwinpr3.so.3
-lrwxrwxrwx root/root    usr/lib/libwinpr3.so.3 -> libwinpr3.so.3.33.1
--rwxr-xr-x root/root    usr/lib/libwinpr3.so.3.33.1
+lrwxrwxrwx root/root    usr/lib/libwinpr3.so.3 -> libwinpr3.so.3.34.0
+-rwxr-xr-x root/root    usr/lib/libwinpr3.so.3.34.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/freerdp-client3.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/freerdp-server-proxy3.pc
