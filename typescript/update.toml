@@ -1,9 +1,0 @@
-name = "typescript"
-provider = "github"
-
-[source]
-owner = "microsoft"
-repo = "%(name)"
-
-[version.filter]
-exclude = ['.*-beta$']
