@@ -1,6 +1,0 @@
-name = "efibootmgr-gui"
-provider = "github"
-
-[source]
-owner = "Elinvention"
-repo = "efiboots"
