@@ -6,7 +6,7 @@ homepage="https://github.com/Andrew-Velox/animfetch"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=animfetch
-version=0.2.0
+version=0.3.0
 release=1
 source="${name}-${version}.tar.gz::https://github.com/Andrew-Velox/${name}/archive/refs/tags/v${version}.tar.gz"
 
