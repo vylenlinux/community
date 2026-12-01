@@ -1,0 +1,11 @@
+name = "accounts-qml-module"
+provider = "gitlab"
+
+[source]
+project = "accounts-sso/%(name)"
+
+[version.normalize]
+strip_prefix = "VERSION_"
+
+[version.filter]
+include = ['^VERSION_.*$']
