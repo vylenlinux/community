@@ -6,4 +6,7 @@ owner = "%(name)"
 repo = "%(name)"
 
 [version.filter]
-exclude = ['^v.*-beta.*$']
+exclude = [
+    '^v.*-beta.*$',
+    '^v.*-rc$'
+]
