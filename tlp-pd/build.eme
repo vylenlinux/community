@@ -13,5 +13,9 @@ source="https://github.com/linrunner/tlp/archive/${version}/tlp-${version}.tar.g
 build() {
     # shellcheck disable=SC2164
     cd "TLP-${version}"
+
+    export TLP_NO_INIT=1
+    export TLP_SBIN=/usr/bin
+
     make DESTDIR="${PKG}" install-pd install-man-pd
 }
