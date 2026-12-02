@@ -3,6 +3,6 @@ provider = "html"
 
 [html]
 url = "https://xapian.org/download"
-selector = 'a[href*="xapian-core-"]'
+selector = 'a[href*="%(name)-"]'
 attribute = "href"
-version_regex = 'xapian-core-([0-9]+(?:\.[0-9]+)+)\.tar\.xz$'
+version_regex = '%(name)-([0-9]+(?:\.[0-9]+)+)\.tar\.xz$'
