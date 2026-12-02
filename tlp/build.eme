@@ -8,6 +8,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=tlp
 version=1.11.0
 release=1
+backup="etc/${name}.conf"
 source="https://github.com/linrunner/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
@@ -19,5 +20,5 @@ build() {
     export TLP_WITH_ELOGIND=0
     export TLP_WITH_SYSTEMD=1
 
-    make DESTDIR="${PKG}" install
+    make DESTDIR="${PKG}" install-tlp install-man-tlp
 }

@@ -1,0 +1,7 @@
+name = "tlp-pd"
+provider = "github"
+dedup_key = "tlp"
+
+[source]
+owner = "linrunner"
+repo = "tlp"

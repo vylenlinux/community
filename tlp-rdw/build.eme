@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Linux Advanced Power Management - Radio Device Wizard"
+homepage="https://linrunner.de/en/tlp/tlp.html"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=tlp-rdw
+version=1.11.0
+release=1
+source="https://github.com/linrunner/tlp/archive/${version}/tlp-${version}.tar.gz"
+
+build() {
+    # shellcheck disable=SC2164
+    cd "TLP-${version}"
+    make DESTDIR="${PKG}" install-rdw install-man-rdw
+}
