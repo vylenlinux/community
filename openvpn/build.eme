@@ -6,7 +6,7 @@ homepage="https://openvpn.net/community/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=openvpn
-version=2.7.9
+version=2.7.10
 release=1
 source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -14,13 +14,14 @@ build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
-    sed -i '/^CONFIGURE_DEFINES=/s/set/env/g' configure.ac
+    sed '/^CONFIGURE_DEFINES=/s/set/env/g' -i configure.ac
     autoreconf -fi
 
     ./configure \
         --prefix=/usr \
         --sbindir=/usr/bin \
         --libexecdir=/usr/lib \
+        \
         --enable-iproute2 \
         --enable-plugins \
         --enable-pkcs11 \
