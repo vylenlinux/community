@@ -6,18 +6,18 @@ homepage="https://github.com/d4nj1/TLPUI"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tlpui
-version=1.10.1
+version=1.11.0
 release=1
-source="${name}-${version}.tar.gz::https://github.com/d4nj1/${name}/archive/refs/tags/${name}-${version}.tar.gz"
+source="https://github.com/d4nj1/${name}/archive/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "TLPUI-${name}-${version}"
 
-    python3 -m build \
-        --wheel \
-        --no-isolation
+    gpep517 build-wheel \
+        --wheel-dir .dist \
+        --output-fd 3 3>&1 >&2
 
-    python3 -m installer --destdir="${PKG}" dist/*.whl
+    python3 -m installer -d "${PKG}" .dist/*.whl
     install -Dm664 "${name}.desktop" -t "${PKG}/usr/share/applications/"
 }
