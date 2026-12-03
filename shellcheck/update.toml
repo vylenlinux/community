@@ -1,0 +1,6 @@
+name = "shellcheck"
+provider = "github"
+
+[source]
+owner = "koalaman"
+repo = "%(name)"
