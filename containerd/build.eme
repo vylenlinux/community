@@ -6,7 +6,7 @@ homepage="https://containerd.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=containerd
-version=2.4.2
+version=2.4.3
 release=1
 source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/refs/tags/v${version}.tar.gz"
 
@@ -16,7 +16,7 @@ build() {
     export GO111MODULE=on
 
     # fix paths in service
-    sed -i 's,/sbin,/usr/bin,;s,/usr/local,/usr,' "${name}.service"
+    sed 's,/sbin,/usr/bin,;s,/usr/local,/usr,' -i "${name}.service"
 
     export GOFLAGS="${GOFLAGS} \
         -modcacherw \
@@ -24,7 +24,7 @@ build() {
 
     make \
         VERSION="v${version}" \
-        REVISION="b7a25261e029d68978bbf290df0a62fc819b3c51" \
+        REVISION=4c315d1b6e22360ebab31214e9e4302f503988df \
         BUILDMODE=pie
 
     make VERSION="v${version}" man
