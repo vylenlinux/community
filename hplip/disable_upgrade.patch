@@ -1,13 +1,11 @@
---- upgrade.py.orig	2013-10-31 12:46:54.000000000 +0100
-+++ upgrade.py	2013-12-04 14:58:03.000000000 +0100
-@@ -134,6 +134,11 @@ except getopt.GetoptError, e:
+--- a/upgrade.py	2026-11-12 10:33:03.000000000 +0100
++++ b/upgrade.py	2026-12-03 19:49:38.917000000 +0100
+@@ -208,6 +208,9 @@
  if os.getenv("HPLIP_DEBUG"):
      log.set_level('debug')
- 
-+
-+log.warn("HPLIP upgrade is disabled by Archlinux for security reasons, see https://bugs.archlinux.org/task/38083 - if you like to upgrade HPLIP, use the Archlinux software package manager pacman.")
+
++log.warn("HPLIP upgrade is disabled by Vylen Linux for security reasons.")
 +clean_exit(1)
-+
 +
  for o, a in opts:
      if o in ('-h', '--help'):

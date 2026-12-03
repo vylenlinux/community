@@ -1,0 +1,20 @@
+--- a/configure.in	2026-11-12 10:33:02.000000000 +0100
++++ b/configure.in	2026-12-03 19:51:02.655000000 +0100
+@@ -629,7 +629,7 @@
+ 
+ SAVE_CPPFLAGS="$CPPFLAGS"
+ save_CFLAGS="$CFLAGS"
+-CFLAGS=`python-config --includes`
++CFLAGS=`python3-config --includes`
+ if [ $? -eq 0 ] 
+ then
+    echo $FLAGS
+@@ -641,7 +641,7 @@
+    fi
+ fi
+ 
+-#CFLAGS=`(python-config --includes)`
++#CFLAGS=`(python3-config --includes)`
+ if test "$class_driver" = "no" && test "$hpijs_only_build" = "no" && test "$lite_build" = "no" && test "$hpcups_only_build" = "no"; then
+    AC_ARG_VAR([PYTHON], [Python interpreter/compiler command])
+    AC_CHECK_PROGS(PYTHON,[python python3 python2])

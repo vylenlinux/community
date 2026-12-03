@@ -1,13 +1,13 @@
-diff -up hplip-3.20.9/configure.in.configure-python hplip-3.20.9/configure.in
---- hplip-3.20.9/configure.in.configure-python	2020-09-23 07:24:27.000000000 +0200
-+++ hplip-3.20.9/configure.in	2020-10-02 07:27:09.082331431 +0200
-@@ -604,17 +604,29 @@ if test "$class_driver" = "no" && test "
+--- a/configure.in
++++ b/configure.in
+@@ -627,18 +627,29 @@
     fi
  fi
- 
+
 -SAVE_CPPFLAGS="$CPPFLAGS"
+-save_CFLAGS="$CFLAGS"
 -CFLAGS=`python-config --includes`
--if [ $? -eq 0 ] 
+-if [ $? -eq 0 ]
 -then
 -   echo $FLAGS
 -else
@@ -40,9 +40,9 @@ diff -up hplip-3.20.9/configure.in.configure-python hplip-3.20.9/configure.in
 +  CFLAGS="$SAVE_CFLAGS"
 +  LIBS="$SAVE_LIBS"
  fi
- 
+
  #CFLAGS=`(python-config --includes)`
-@@ -631,7 +643,6 @@ if test "$class_driver" = "no" && test "
+@@ -681,7 +692,6 @@
     AS_IF([test "x$FOUND_HEADER" != "xyes"],
            [AC_MSG_ERROR([cannot find python-devel support], 6)])
  fi

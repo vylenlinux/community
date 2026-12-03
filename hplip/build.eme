@@ -6,7 +6,7 @@ homepage="https://sourceforge.net/projects/hplip"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hplip
-version=3.26.6
+version=3.26.10
 release=1
 
 source="http://downloads.sourceforge.net/project/${name}/${name}/${version}/${name}-${version}.tar.gz
@@ -18,12 +18,9 @@ source="http://downloads.sourceforge.net/project/${name}/${name}/${version}/${na
     0024-fix-hp-scanui-desktop-file.patch
     disable_upgrade.patch
     fix-hp-scan-size-crash.patch
-    hplip-configure-python.patch
-    hplip-gcc15-stdc23.patch
-    hplip-hpaio-gcc14.patch
-    hplip-no-urlopener.patch
-    hplip-pserror-gcc14.patch
-    python3.diff
+    ${name}-configure-python.patch
+    ${name}-no-urlopener.patch
+    ${name}-python3-config.patch
     reproducible-gzip.patch"
 
 build() {
@@ -31,8 +28,8 @@ build() {
     cd "${name}-${version}"
     export AUTOMAKE="automake --foreign"
 
-    # disable insecure update - https://bugs.archlinux.org/task/38083
-    patch -Np0 -i "${SRC}/disable_upgrade.patch"
+    # disable insecure update
+    patch -Np1 -i "${SRC}/disable_upgrade.patch"
 
     # add missing 'include <cups/ppd.h>' at various places
     patch -Np1 -i "${SRC}/0022-Add-include-cups-ppd.h-in-various-places-as-CUPS-2.2.patch"
@@ -40,16 +37,12 @@ build() {
     # fix some handling unicode file names FS#58412
     patch -Np1 -i "${SRC}/0023-Fix-handling-of-unicode-filenames-in-sixext.py.patch"
 
-    # Workaround patch for missing Python3 transition of the old
-    # (pre-USB-storage) photo memory card support (pcardext) - Debian patch
-    patch -Np1 -i "${SRC}/python3.diff"
-
     # fix model support / Debian patch / FS#74942
     patch -Np1 -i "${SRC}/0003-models.dat-Re-add-drivers-missing-from-3.19.1.patch"
 
     # https://bugs.launchpad.net/hplip/+bug/1879445
     # broken scanning - https://bugs.archlinux.org/task/66704
-    patch -Np1 -i "${SRC}/hplip-configure-python.patch"
+    patch -Np1 -i "${SRC}/${name}-configure-python.patch"
 
     # allow non-jpeg scanning on all-in-one devices - FS#78135
     patch -Np1 -i "${SRC}/0018-Allow-non-JPEG-scanning-on-the-HP-DeskJet-3520-All-i.patch"
@@ -60,23 +53,17 @@ build() {
     # make gzip creation reproducible by removing the timestamp
     patch -Np1 -i "${SRC}/reproducible-gzip.patch"
 
-    # fix build with gcc14
-    patch -Np1 -i "${SRC}/hplip-hpaio-gcc14.patch"
-    patch -Np1 -i "${SRC}/hplip-pserror-gcc14.patch"
-
-    # fix build with gcc15
-    patch -Np1 -i "${SRC}/hplip-gcc15-stdc23.patch"
-
     # Python 3.14 removed urlopener
     # https://bugs.launchpad.net/hplip/+bug/2115046
-    patch -Np1 -i "${SRC}/hplip-no-urlopener.patch"
+    patch -Np1 -i "${SRC}/${name}-no-urlopener.patch"
 
     # fix hp-scan crash when --size is omitted
     patch -Np1 -i "${SRC}/fix-hp-scan-size-crash.patch"
 
-    autoreconf \
-        --force \
-        --install
+    # Use python3-config instead of python-config
+    patch -Np1 -i "${SRC}/${name}-python3-config.patch"
+
+    autoreconf -fi
 
     export CFLAGS="${CFLAGS} \
         -Wno-deprecated-declarations \
@@ -85,13 +72,15 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
         --enable-qt5 \
-        --disable-qt4 \
         --enable-hpcups-install \
         --enable-cups-drv-install \
+        --enable-pp-build \
+        \
+        --disable-qt4 \
         --disable-imageProcessor-build \
-        --disable-network-build \
-        --enable-pp-build
+        --disable-network-build
 
     make rulesdir=/usr/lib/udev/rules.d DESTDIR="${PKG}" install
 
