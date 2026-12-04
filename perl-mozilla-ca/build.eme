@@ -6,9 +6,9 @@ homepage="https://metacpan.org/release/Mozilla-CA/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-mozilla-ca
-version=20261105
+version=20261204
 release=1
-source="${name}-${version}.tar.gz::https://github.com/libwww-perl/Mozilla-CA/archive/refs/tags/v${version}.tar.gz"
+source="https://github.com/libwww-perl/Mozilla-CA/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
