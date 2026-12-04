@@ -4,3 +4,6 @@ provider = "github"
 [source]
 owner = "obsproject"
 repo = "%(name)"
+
+[version.filter]
+exclude = ['.*-beta.*']
