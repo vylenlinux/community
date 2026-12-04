@@ -1,5 +1,0 @@
-name = "eigen"
-provider = "gitlab"
-
-[source]
-project = "libeigen/%(name)"
