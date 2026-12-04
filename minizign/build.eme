@@ -13,10 +13,7 @@ source="${name}-${version}.tar.gz::https://github.com/jedisct1/zig-minisign/arch
 build() {
     # shellcheck disable=SC2164
     cd "zig-minisign-${version}"
-
-    zig build \
-        -Dcpu=baseline \
-        -Doptimize=ReleaseSmall
+    zig build -Doptimize=ReleaseSmall
 
     install -Dm755 "zig-out/bin/${name}" -t "${PKG}/usr/bin/"
 }
