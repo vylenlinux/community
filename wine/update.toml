@@ -6,4 +6,7 @@ instance = "https://gitlab.winehq.org/"
 project = "%(name)/%(name)"
 
 [version.normalize]
-strip_prefix = "wine-"
+strip_prefix = "%(name)-"
+
+[version.filter]
+exclude = ['.*-rc.*']
