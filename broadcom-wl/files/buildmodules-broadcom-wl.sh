@@ -14,7 +14,12 @@ dkms_install() {
 }
 
 dkms_remove() {
-    dkms remove -m broadcom-wl --all
+    for dir in /var/lib/dkms/broadcom-wl/[0-9]*; do
+        [ -d "${dir}" ] || continue
+        dkms remove -m "broadcom-wl/${dir##*/}" --all || :
+    done
+
+    rm -rf -- /var/lib/dkms/broadcom-wl
 }
 
 case "${1}" in
