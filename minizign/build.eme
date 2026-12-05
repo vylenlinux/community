@@ -6,7 +6,7 @@ homepage="https://github.com/jedisct1/zig-minisign/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=minizign
-version=0.2.0
+version=0.2.1
 release=1
 source="https://github.com/jedisct1/zig-minisign/archive/${version}/${name}-${version}.tar.gz"
 
