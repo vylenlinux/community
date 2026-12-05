@@ -1,12 +1,12 @@
 dmidecode
 dnsmasq
-gtk-vnc
 gtksourceview4
+gtk-vnc
 iptables
 libosinfo
 libvirt-glib
 python3-certifi
-python3-libvirt
+python3-libvirt-python
 python3-requests
 spice-gtk
 vte
