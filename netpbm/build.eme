@@ -6,7 +6,7 @@ homepage="https://netpbm.sourceforge.net/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=netpbm
-version=11.16.5
+version=11.16.7
 release=1
 
 source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz
