@@ -6,7 +6,7 @@ homepage="https://github.com/hyprwm/hyprgraphics"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hyprgraphics
-version=0.7.0
+version=0.8.0
 release=1
 source="https://github.com/hyprwm/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
