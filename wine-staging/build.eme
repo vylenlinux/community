@@ -6,27 +6,30 @@ homepage="https://gitlab.winehq.org/wine/wine/-/wikis/home"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine-staging
-version=11.23
+version=12.0+rc1
 release=1
 
 vgecko=2.47.4
 vmono=11.3.0
 
-source="https://dl.winehq.org/wine/source/${version%%.*}.x/wine-${version}.tar.xz
-    ${name}-${version}.tar.gz::https://gitlab.winehq.org/wine/${name}/-/archive/v${version}/${name}-v${version}.tar.gz
+_version="$(printf "%s" "${version}" | tr '+' '-')"
+#source="https://dl.winehq.org/wine/source/${version%%.*}.x/wine-${version}.tar.xz"
+
+source="https://dl.winehq.org/wine/source/${version%%+*}/wine-${_version}.tar.xz
+    ${name}-${version}.tar.gz::https://gitlab.winehq.org/wine/${name}/-/archive/v${_version}/${name}-v${_version}.tar.gz
     https://dl.winehq.org/wine/wine-gecko/${vgecko}/wine-gecko-${vgecko}-x86.msi
     https://dl.winehq.org/wine/wine-gecko/${vgecko}/wine-gecko-${vgecko}-x86_64.msi
     https://dl.winehq.org/wine/wine-mono/${vmono}/wine-mono-${vmono}-x86.msi"
 
 build() {
-    (cd "wine-${version}" && "../${name}-v${version}/staging/patchinstall.py" DESTDIR="${PWD}" --all)
+    (cd "wine-${_version}" && "../${name}-v${version}/staging/patchinstall.py" DESTDIR="${PWD}" --all)
     export CPPFLAGS="${CPPFLAGS} -D_FORTIFY_SOURCE=0"
 
     mkdir wine64
     # shellcheck disable=SC2164
     cd wine64
 
-    "../wine-${version}/configure" \
+    "../wine-${_version}/configure" \
         --prefix=/usr \
         --libdir=/usr/lib \
         \

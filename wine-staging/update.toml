@@ -8,5 +8,5 @@ project = "wine/%(name)"
 [version.normalize]
 strip_prefix = "%(name)-"
 
-[version.filter]
-exclude = ['.*-rc.*']
+#[version.filter]
+#exclude = ['.*-rc.*']

@@ -401,6 +401,8 @@ drwxr-xr-x root/root    usr/include/wine/windows/
 -rw-r--r-- root/root    usr/include/wine/windows/d2d1effects_1.idl
 -rw-r--r-- root/root    usr/include/wine/windows/d2d1effects_2.h
 -rw-r--r-- root/root    usr/include/wine/windows/d2d1effects_2.idl
+-rw-r--r-- root/root    usr/include/wine/windows/d2d1svg.h
+-rw-r--r-- root/root    usr/include/wine/windows/d2d1svg.idl
 -rw-r--r-- root/root    usr/include/wine/windows/d2dbasetypes.h
 -rw-r--r-- root/root    usr/include/wine/windows/d2derr.h
 -rw-r--r-- root/root    usr/include/wine/windows/d3d.h
@@ -2408,6 +2410,7 @@ drwxr-xr-x root/root    usr/lib/wine/i386-windows/
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/rundll.exe16
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/rundll32.exe
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/samlib.dll
+-rw-r--r-- root/root    usr/lib/wine/i386-windows/sane.ds
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/sapi.dll
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/sas.dll
 -rw-r--r-- root/root    usr/lib/wine/i386-windows/sc.exe
@@ -2976,6 +2979,7 @@ drwxr-xr-x root/root    usr/lib/wine/x86_64-unix/
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/odbc32.so
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/opengl32.so
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/qcap.so
+-rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/sane.so
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/secur32.so
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/win32u.so
 -rwxr-xr-x root/root    usr/lib/wine/x86_64-unix/wine
@@ -3730,6 +3734,7 @@ drwxr-xr-x root/root    usr/lib/wine/x86_64-windows/
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/runas.exe
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/rundll32.exe
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/samlib.dll
+-rw-r--r-- root/root    usr/lib/wine/x86_64-windows/sane.ds
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/sapi.dll
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/sas.dll
 -rw-r--r-- root/root    usr/lib/wine/x86_64-windows/sc.exe

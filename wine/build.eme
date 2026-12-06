@@ -6,13 +6,16 @@ homepage="https://dl.winehq.org/wine"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine
-version=11.23
+version=12.0+rc1
 release=1
-source="https://dl.winehq.org/${name}/source/${version%%.*}.x/${name}-${version}.tar.xz"
+
+_version="$(printf "%s" "${version}" | tr '+' '-')"
+source="https://dl.winehq.org/${name}/source/${version%%+*}/${name}-${_version}.tar.xz"
+#source="https://dl.winehq.org/${name}/source/${version%%.*}.x/${name}-${version}.tar.xz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "${name}-${version}"
+    cd "${name}-${_version}"
 
     mkdir build64
     # shellcheck disable=SC2164
@@ -22,14 +25,14 @@ build() {
         --prefix=/usr \
         --libdir=/usr/lib \
         \
+        --enable-win64 \
+        --enable-archs=i386,x86_64 \
+        --enable-build-id \
+        \
         --with-x \
         --with-wayland \
         --with-gstreamer \
         --with-freetype \
-        \
-        --enable-win64 \
-        --enable-archs=i386,x86_64 \
-        --enable-build-id \
         \
         --disable-tests
 
