@@ -4,11 +4,11 @@ drwxr-xr-x root/root    usr/bin/
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/python3.15/
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/METADATA
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/RECORD
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/WHEEL
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/entry_points.txt
+drwxr-xr-x root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/METADATA
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/RECORD
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/WHEEL
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/entry_points.txt
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/yt_dlp/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/YoutubeDL.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/__init__.py
@@ -1603,6 +1603,8 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pyca
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/streetvoice.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/stripchat.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/stripchat.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/studyflix.cpython-315.opt-1.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/studyflix.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/stv.cpython-315.opt-1.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/stv.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pycache__/subsplash.cpython-315.opt-1.pyc
@@ -2748,6 +2750,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/__pyca
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/streamcz.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/streetvoice.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/stripchat.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/studyflix.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/stv.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/subsplash.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/yt_dlp/extractor/substack.py
