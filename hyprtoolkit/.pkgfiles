@@ -6,14 +6,18 @@ drwxr-xr-x root/root    usr/include/hyprtoolkit/core/
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/Backend.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/BackendServices.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/CoreMacros.hpp
+-rw-r--r-- root/root    usr/include/hyprtoolkit/core/DragAndDrop.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/EmbeddedBackend.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/Input.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/LogTypes.hpp
+-rw-r--r-- root/root    usr/include/hyprtoolkit/core/Markup.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/Output.hpp
+-rw-r--r-- root/root    usr/include/hyprtoolkit/core/Screencopy.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/SessionLock.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/core/Timer.hpp
 drwxr-xr-x root/root    usr/include/hyprtoolkit/element/
 -rw-r--r-- root/root    usr/include/hyprtoolkit/element/Button.hpp
+-rw-r--r-- root/root    usr/include/hyprtoolkit/element/Canvas.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/element/Checkbox.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/element/ColumnLayout.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/element/Combobox.hpp
@@ -35,18 +39,22 @@ drwxr-xr-x root/root    usr/include/hyprtoolkit/palette/
 -rw-r--r-- root/root    usr/include/hyprtoolkit/palette/Gradient.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/palette/Palette.hpp
 drwxr-xr-x root/root    usr/include/hyprtoolkit/system/
+-rw-r--r-- root/root    usr/include/hyprtoolkit/system/DesktopMethods.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/system/Icons.hpp
 drwxr-xr-x root/root    usr/include/hyprtoolkit/types/
+-rw-r--r-- root/root    usr/include/hyprtoolkit/types/CornerRadii.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/types/FontTypes.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/types/ImageTypes.hpp
+-rw-r--r-- root/root    usr/include/hyprtoolkit/types/LayoutTypes.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/types/PointerShape.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/types/SizeType.hpp
 drwxr-xr-x root/root    usr/include/hyprtoolkit/window/
+-rw-r--r-- root/root    usr/include/hyprtoolkit/window/ContextMenu.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/window/EmbeddedSurface.hpp
 -rw-r--r-- root/root    usr/include/hyprtoolkit/window/Window.hpp
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libhyprtoolkit.so -> libhyprtoolkit.so.7
--rwxr-xr-x root/root    usr/lib/libhyprtoolkit.so.0.7.0
-lrwxrwxrwx root/root    usr/lib/libhyprtoolkit.so.7 -> libhyprtoolkit.so.0.7.0
+lrwxrwxrwx root/root    usr/lib/libhyprtoolkit.so -> libhyprtoolkit.so.8
+-rwxr-xr-x root/root    usr/lib/libhyprtoolkit.so.0.8.0
+lrwxrwxrwx root/root    usr/lib/libhyprtoolkit.so.8 -> libhyprtoolkit.so.0.8.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/hyprtoolkit.pc
