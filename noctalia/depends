@@ -4,9 +4,9 @@ jemalloc
 libqalculate
 libsecret
 libsodium
+libwireplumber
 md4c
 nlohmann-json
 sdbus-cpp
 stb
 tomlplusplus
-wireplumber
