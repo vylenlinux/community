@@ -27,7 +27,7 @@ drwxr-xr-x root/root    usr/share/android-tools/completions/
 -rw-r--r-- root/root    usr/share/android-tools/completions/fastboot
 drwxr-xr-x root/root    usr/share/android-tools/mkbootimg/
 drwxr-xr-x root/root    usr/share/android-tools/mkbootimg/gki/
--rw-r--r-- root/root    usr/share/android-tools/mkbootimg/gki/generate_gki_certificate.py
+-rwxr-xr-x root/root    usr/share/android-tools/mkbootimg/gki/generate_gki_certificate.py
 -rwxr-xr-x root/root    usr/share/android-tools/mkbootimg/mkbootimg.py
 drwxr-xr-x root/root    usr/share/bash-completion/
 drwxr-xr-x root/root    usr/share/bash-completion/completions/
