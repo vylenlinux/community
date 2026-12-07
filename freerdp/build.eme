@@ -6,7 +6,7 @@ homepage="https://www.freerdp.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=freerdp
-version=3.34.1
+version=3.34.2
 release=1
 source="https://github.com/${name}/${name}/archive/${version}/${name}-${version}.tar.gz"
 
@@ -14,9 +14,12 @@ build() {
     cmake -S "FreeRDP-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DCHANNEL_URBDRC_CLIENT=ON \
         -DCMAKE_SKIP_INSTALL_RPATH=ON \
         \
