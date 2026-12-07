@@ -1,5 +1,6 @@
 name = "mingw-w64-binutils"
 provider = "ftp"
+dedup_key = "binutils"
 
 [ftp]
 url = "https://ftp.gnu.org/gnu/binutils/"
