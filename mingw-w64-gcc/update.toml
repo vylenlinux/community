@@ -1,5 +1,12 @@
 name = "mingw-w64-gcc"
-provider = "repology"
+provider = "cgit"
+dedup_key = "gcc"
 
 [source]
-package = "mingw-w64-gcc"
+url = "https://gcc.gnu.org/git/gcc.git"
+
+[version.normalize]
+strip_prefix = "releases/gcc-"
+
+[version.filter]
+include = ['releases/gcc-.*']
