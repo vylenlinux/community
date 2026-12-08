@@ -1,5 +1,10 @@
 name = "brother-brscan4"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "brscan4"
+[html]
+url = "https://support.brother.com/g/b/downloadlist.aspx?c=gb&lang=en&prod=dcpl2530dw_eu&os=127&dlid=dlf105203_000&type3=564"
+selector = "td"
+version_regex = '\((.*)\)'
+
+[version.normalize]
+replace = { "-" = "_" }

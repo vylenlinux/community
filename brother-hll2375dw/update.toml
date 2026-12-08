@@ -1,5 +1,7 @@
 name = "brother-hll2375dw"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "brother-hll2375dw"
+[html]
+url = "https://support.brother.com/g/b/downloadend.aspx?c=gb&lang=en&prod=hll2375dw_eu_as&os=127&dlid=dlf103533_000&flang=4&type3=10282"
+selector = "td"
+version_regex = '\((.*)-.*\)'
