@@ -6,16 +6,16 @@ homepage="https://github.com/google/re2"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=re2
-version=2025.11.05
+version=2026.12.08
 release=1
 
-_version=$(printf '%s' "${version}" | sed 's/\./-/g')
-source="https://github.com/google/${name}/archive/${_version}/${name}-${_version}.tar.gz"
+_version=$(printf '%s' "${version}" | tr '.' '-')
+source="https://github.com/google/${name}/archive/${_version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
     cd "${name}-${_version}"
 
     make
-    make prefix=/usr DESTDIR="${PKG}" install
+    make prefix=/usr DESTDIR="${PKG}" shared-install
 }
