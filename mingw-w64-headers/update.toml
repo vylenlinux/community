@@ -1,5 +1,7 @@
 name = "mingw-w64-headers"
-provider = "repology"
+provider = "sourceforge"
 
-[source]
-package = "mingw-w64-headers"
+[sourceforge]
+project = "mingw-w64"
+path = "mingw-w64/mingw-w64-release"
+filename = "mingw-w64-v%(version).tar.bz2"

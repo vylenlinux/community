@@ -1,5 +1,8 @@
 name = "mingw-w64-winpthreads"
-provider = "repology"
+provider = "sourceforge"
+dedup_key = "mingw-w64-headers"
 
-[source]
-package = "mingw-w64-winpthreads"
+[sourceforge]
+project = "mingw-w64"
+path = "mingw-w64/mingw-w64-release"
+filename = "mingw-w64-v%(version).tar.bz2"
