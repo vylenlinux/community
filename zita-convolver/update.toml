@@ -1,5 +1,8 @@
 name = "zita-convolver"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "zita-convolver"
+[html]
+url = "https://kokkinizita.linuxaudio.org/linuxaudio/downloads/"
+selector = 'a[href*="%(name)-"][href$=".tar.bz2"]'
+attribute = "href"
+version_regex = '%(name)-(.*)\.tar\.bz2'

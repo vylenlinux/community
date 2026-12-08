@@ -1,5 +1,8 @@
 name = "zita-resampler"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "zita-resampler"
+[html]
+url = "https://kokkinizita.linuxaudio.org/linuxaudio/downloads/"
+selector = 'a[href*="%(name)-"][href$=".tar.xz"]'
+attribute = "href"
+version_regex = '%(name)-(.*)\.tar\.xz'

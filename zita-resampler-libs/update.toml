@@ -1,6 +1,9 @@
 name = "zita-resampler-libs"
-provider = "repology"
+provider = "html"
 dedup_key = "zita-resampler"
 
-[source]
-package = "zita-resampler"
+[html]
+url = "https://kokkinizita.linuxaudio.org/linuxaudio/downloads/"
+selector = 'a[href*="zita-resampler-"][href$=".tar.xz"]'
+attribute = "href"
+version_regex = 'zita-resampler-(.*)\.tar\.xz'
