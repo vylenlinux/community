@@ -1,6 +1,6 @@
 name = "discord"
-provider = "repology"
-skip_update = true # Repology is the only reliable version source
+provider = "json"
 
-[source]
-package = "%(name)-linux"
+[json]
+url = "https://discord.com/api/updates/stable?platform=linux"
+pointer = "/name"
