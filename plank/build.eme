@@ -6,16 +6,15 @@ homepage="https://plankreloaded.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=plank
-version=0.11.178
+version=0.11.179
 release=1
-source="${name}-${version}.tar.gz::https://github.com/zquestz/plank-reloaded/archive/${version}/plank-reloaded-${version}.tar.gz"
+source="https://github.com/zquestz/plank-reloaded/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
     vylen-meson "plank-reloaded-${version}" build \
         -Denable-apport=false \
         -Denable-dbusmenu=yes \
-        -Dproduction-release=true \
-        -Denable-docs=false
+        -Dproduction-release=true
 
     meson compile -C build
     DESTDIR="${PKG}" meson install --no-rebuild -C build
