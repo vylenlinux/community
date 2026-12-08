@@ -5,7 +5,7 @@ description="Compositing manager for X"
 homepage="https://www.x.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
-name=xcompmgr 
+name=xcompmgr
 version=1.1.10
 release=1
 source="https://xorg.freedesktop.org/archive/individual/app/${name}-${version}.tar.xz"
