@@ -1,5 +1,8 @@
 name = "wlrobs"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "wlrobs"
+[html]
+url = "https://hg.sr.ht/~scoopta/%(name)/tags"
+selector = 'a[href*="/archive/"]'
+attribute = "href"
+version_regex = 'archive/v(.*)\.tar\.gz'
