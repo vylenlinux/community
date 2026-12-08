@@ -1,5 +1,6 @@
 name = "xautolock"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "xautolock"
+[ftp]
+url = "https://ibiblio.org/pub/Linux/X11/screensavers/"
+filename = "%(name)-%(version).tgz"
