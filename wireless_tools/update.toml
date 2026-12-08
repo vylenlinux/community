@@ -1,11 +1,9 @@
 name = "wireless_tools"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "wireless-tools"
-
-[repology]
-include_devel = true
-
-[version.normalize]
-replace = { "~" = ".", "_" = "." }
+[html]
+url = "https://hewlettpackard.github.io/wireless-tools/Tools.html"
+selector = 'a[href$=".tar.gz"]'
+attribute = "href"
+version_regex = '%(name)\.(.*)\.tar\.gz'
+include_prereleases = true
