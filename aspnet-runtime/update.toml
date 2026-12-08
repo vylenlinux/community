@@ -1,7 +1,7 @@
 name = "aspnet-runtime"
-provider = "repology"
+provider = "json"
 dedup_key = "dotnet-sdk"
-skip_update = true # Repology is the only reliable version source
 
-[source]
-package = "dotnet"
+[json]
+url = "https://builds.dotnet.microsoft.com/dotnet/release-metadata/releases-index.json"
+pointer = "/releases-index/0/latest-sdk"
