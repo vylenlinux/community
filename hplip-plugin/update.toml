@@ -1,5 +1,6 @@
 name = "hplip-plugin"
 provider = "repology"
+dedup_key = "hplip"
 
 [source]
 package = "hplip-plugin"
