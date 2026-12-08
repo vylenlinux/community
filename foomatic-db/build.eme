@@ -6,11 +6,11 @@ homepage="http://www.linuxprinting.org/foomatic.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=foomatic-db
-version=20260904
+version=20261208+1
 release=1
 
-commit=76dd1e31354c189b2edd9ae8201285d622c89395
-source="${name}-${version}-${commit}.tar.gz::https://github.com/OpenPrinting/${name}/archive/${commit}.tar.gz"
+commit=3029033f170819f788e06c4eb063fa67930f776b
+source="https://github.com/OpenPrinting/${name}/archive/${commit}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -19,9 +19,11 @@ build() {
 
     ./configure \
         --prefix=/usr \
+        \
+        --with-drivers=NOOBSOLETES,NOEMPTYCMDLINE \
+        \
         --disable-gzip-ppds \
-        --disable-ppds-to-cups \
-        --with-drivers=NOOBSOLETES,NOEMPTYCMDLINE
+        --disable-ppds-to-cups
 
     make DESTDIR="${PKG}" install
 
