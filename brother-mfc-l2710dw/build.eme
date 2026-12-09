@@ -14,7 +14,7 @@ build() {
     _model="MFCL2710DW"
 
     install -dm755 "${PKG}/usr/lib/cups/filter" \
-       "${PKG}/usr/share/cups/model"
+        "${PKG}/usr/share/cups/model"
 
     # using /usr/share instead of /opt
     mv opt/brother -t "${PKG}/usr/share/"
