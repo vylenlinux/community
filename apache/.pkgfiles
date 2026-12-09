@@ -726,6 +726,7 @@ drwxr-xr-x root/root    usr/share/httpd/manual/images/
 -rw-r--r-- root/root    usr/share/httpd/manual/images/filter_arch.pt-br.png
 -rw-r--r-- root/root    usr/share/httpd/manual/images/filter_arch.tr.png
 -rw-r--r-- root/root    usr/share/httpd/manual/images/home.gif
+-rw-r--r-- root/root    usr/share/httpd/manual/images/httpd_logo.png
 -rw-r--r-- root/root    usr/share/httpd/manual/images/index.gif
 -rw-r--r-- root/root    usr/share/httpd/manual/images/left.gif
 -rw-r--r-- root/root    usr/share/httpd/manual/images/mod_filter_new.gif

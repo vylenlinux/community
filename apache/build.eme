@@ -6,7 +6,7 @@ homepage="https://downloads.apache.org/httpd/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=apache
-version=2.4.71
+version=2.4.72
 release=1
 
 source="${name}-${version}.tar.bz2::https://archive.apache.org/dist/httpd/httpd-${version}.tar.bz2
@@ -35,10 +35,12 @@ build() {
         --enable-mods-shared="all cgi" \
         --enable-mpms-shared=all \
         --enable-suexec=shared \
+        \
         --with-apr=/usr/bin/apr-1-config \
         --with-apr-util=/usr/bin/apu-1-config \
+        \
         --with-suexec-bin=/usr/lib/httpd/suexec \
-        --with-suexec-caller=apache \
+        --with-suexec-caller="${name}" \
         --with-suexec-docroot=/srv/www \
         --with-suexec-logfile=/var/log/httpd/suexec.log \
         --with-suexec-uidmin=100 \
