@@ -22,13 +22,13 @@ drwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/
 drwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/armv7l/
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/armv7l/brprintconflsr3
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/armv7l/rawtobr3
-lrwxrwxrwx root/root    usr/share/brother/Printers/HLL2375DW/lpd/brprintconflsr3 -> /usr/share/brother/Printers/HLL2375DW/lpd//brprintconflsr3
+lrwxrwxrwx root/root    usr/share/brother/Printers/HLL2375DW/lpd/brprintconflsr3 -> /usr/share/brother/Printers/HLL2375DW/lpd/x86_64/brprintconflsr3
 drwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/i686/
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/i686/brprintconflsr3
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/i686/rawtobr3
 lrwxrwxrwx root/root    usr/share/brother/Printers/HLL2375DW/lpd/inf -> /usr/share/brother/Printers/HLL2375DW/inf
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/lpdfilter
-lrwxrwxrwx root/root    usr/share/brother/Printers/HLL2375DW/lpd/rawtobr3 -> /usr/share/brother/Printers/HLL2375DW/lpd//rawtobr3
+lrwxrwxrwx root/root    usr/share/brother/Printers/HLL2375DW/lpd/rawtobr3 -> /usr/share/brother/Printers/HLL2375DW/lpd/x86_64/rawtobr3
 drwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/x86_64/
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/x86_64/brprintconflsr3
 -rwxr-xr-x root/root    usr/share/brother/Printers/HLL2375DW/lpd/x86_64/rawtobr3
