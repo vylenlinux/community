@@ -1,7 +1,0 @@
-name = "brother-mfc-l2710dw"
-provider = "html"
-
-[html]
-url = "https://support.brother.com/g/b/downloadend.aspx?c=gb&lang=en&prod=mfcl2710dw_us_eu_as&os=127&dlid=dlf103525_000&flang=4&type3=10282"
-selector = "td"
-version_regex = '\((.*)-.*\)'
