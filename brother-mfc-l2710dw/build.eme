@@ -11,26 +11,24 @@ release=1
 source="${name}-${version}.rpm::https://download.brother.com/welcome/dlf103525/mfcl2710dwpdrv-${version}-0.i386.rpm"
 
 build() {
-    _model="MFCL2710DW"
-
     install -dm755 "${PKG}/usr/lib/cups/filter" \
         "${PKG}/usr/share/cups/model"
 
     # using /usr/share instead of /opt
     mv opt/brother -t "${PKG}/usr/share/"
 
-    sed 's|\\\/opt\\\/|\\\/usr\\\/|' -i "${PKG}/usr/share/brother/Printers/${_model}/cupswrapper/lpdwrapper"
-    sed 's|\\\/opt\\\/|\\\/usr\\\/|' -i "${PKG}/usr/share/brother/Printers/${_model}/lpd/lpdfilter"
+    sed 's|\\/opt\\/|\\/usr\\/|' -i \
+        "${PKG}/usr/share/brother/Printers/MFCL2710DW/cupswrapper/lpdwrapper" \
+        "${PKG}/usr/share/brother/Printers/MFCL2710DW/lpd/lpdfilter"
 
     # symlink for lpdwrapper so it correctly figures out the printer model from the path
-    ln -s "/usr/share/brother/Printers/${_model}/cupswrapper/lpdwrapper" "${PKG}/usr/lib/cups/filter/brother_lpdwrapper_${_model}"
+    ln -s "/usr/share/brother/Printers/MFCL2710DW/cupswrapper/lpdwrapper" "${PKG}/usr/lib/cups/filter/brother_lpdwrapper_MFCL2710DW"
 
     # symlink for the PPD
-    ln -s "/usr/share/brother/Printers/${_model}/cupswrapper/brother-${_model}-cups-en.ppd" -t "${PKG}/usr/share/cups/model/"
+    ln -s "/usr/share/brother/Printers/MFCL2710DW/cupswrapper/brother-MFCL2710DW-cups-en.ppd" -t "${PKG}/usr/share/cups/model/"
 
     # symlink for inf because it tries to execute it there
-    ln -s "/usr/share/brother/Printers/${_model}/inf" -t "${PKG}/usr/share/brother/Printers/${_model}/lpd/"
+    ln -s "/usr/share/brother/Printers/MFCL2710DW/inf" -t "${PKG}/usr/share/brother/Printers/MFCL2710DW/lpd/"
 
-    # /etc/printcap is managed by cups
-    find "${PKG}" -type f -name 'setupPrintcap*' -delete
+    rm -f "${PKG}/usr/share/brother/Printers/MFCL2710DW/inf/setupPrintcap"
 }
