@@ -6,15 +6,15 @@ homepage="https://support.brother.com/g/b/index.aspx"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=brother-brscan4
-version=0.4.11_1
+version=0.4.11+2
 release=1
 
-_version=$(printf "%s" "${version}" | sed 's/_/-/g')
+_version=$(printf "%s" "${version}" | sed 's/+/-/g')
 source="${name}-${version}.rpm::https://download.brother.com/welcome/dlf105203/brscan4-${_version}.x86_64.rpm"
 
 build() {
     for x in etc opt usr; do
-        cp -r "${x}" -t "${PKG}"
+        mv "${x}" -t "${PKG}"
     done
 
     mv "${PKG}/usr/lib64" "${PKG}/usr/lib"
