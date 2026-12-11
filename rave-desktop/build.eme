@@ -1,0 +1,21 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Social streaming app"
+homepage="https://rave.io"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=rave-desktop
+version=1.18.37
+release=1
+source="${name}-${version}.deb::https://cdn.rave.io/${name}/linux/x64/${name}_${version}_amd64.deb"
+
+build() {
+    bsdtar -xf "${name}-${version}.deb"
+    tar xf data.tar.xz -C "${PKG}"
+
+    install -dm755 "${PKG}/usr/bin"
+    ln -s "/opt/Rave/${name}" -t "${PKG}/usr/bin/"
+
+    chmod 4755 "${PKG}/opt/Rave/chrome-sandbox"
+}
