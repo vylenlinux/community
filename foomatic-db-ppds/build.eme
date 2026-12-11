@@ -6,10 +6,10 @@ homepage="http://www.linuxprinting.org/foomatic.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=foomatic-db-ppds
-version=20261208+1
+version=20261211+1
 release=1
 
-commit=3029033f170819f788e06c4eb063fa67930f776b
+commit=a097433135d5b2dfc01d1bc0088b9ad108f7ba93
 source="https://github.com/OpenPrinting/foomatic-db/archive/${commit}/foomatic-db-${version}.tar.gz"
 
 build() {
