@@ -2,6 +2,6 @@ name = "rave-desktop"
 provider = "html"
 
 [html]
-url = "https://cdn.rave.io/rave-desktop/linux/x64/latest-linux.yml"
+url = "https://cdn.rave.io/%(name)/linux/x64/latest-linux.yml"
 selector = "body"
 version_regex = 'version:\s*(.*)'
