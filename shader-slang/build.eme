@@ -6,7 +6,7 @@ homepage="https://shader-slang.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=shader-slang
-version=2026.23.1
+version=2026.24
 release=1
 source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
 
@@ -15,6 +15,7 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_INCLUDEDIR="include/${name}" \
+        \
         -DCMAKE_BUILD_TYPE=Release \
         \
         -DSLANG_USE_SYSTEM_GLSLANG=yes \
