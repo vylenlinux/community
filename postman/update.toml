@@ -1,0 +1,6 @@
+name = "postman"
+provider = "json"
+
+[json]
+url = "https://dl.pstmn.io/api/version/latest?platform=linux64"
+pointer = "/version"

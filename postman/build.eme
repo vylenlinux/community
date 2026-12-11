@@ -1,0 +1,25 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Build, test, and document your APIs faster"
+homepage="https://www.postman.com"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=postman
+version=
+release=112.40.4
+
+source="${name}-${version}.tar.gz::https://dl.pstmn.io/download/version/${version}/linux64
+    ${name}.desktop"
+
+build() {
+    install -dm755 "${PKG}/opt" \
+        "${PKG}/usr/bin" \
+        "${PKG}/usr/share/icons/hicolor/128x128/apps"
+
+    mv Postman "${PKG}/opt/${name}"
+    ln -s "/opt/${name}/Postman" "${PKG}/usr/bin/${name}"
+
+    install -Dm644 "${SRC}/${name}.desktop" -t "${PKG}/usr/share/applications/"
+    ln -s "/opt/${name}/app/resources/app/assets/icon.png" "${PKG}/usr/share/icons/hicolor/128x128/apps/${name}.png"
+}
