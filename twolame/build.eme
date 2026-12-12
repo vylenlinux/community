@@ -1,5 +1,5 @@
-description="twolame mpeg audio layer 2 encoder"
-homepage="http://downloads.sourceforge.net/twolame"
+description="An optimized MPEG Audio Layer 2 (MP2) encoder"
+homepage="http://www.twolame.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=twolame
