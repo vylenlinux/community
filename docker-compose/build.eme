@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Compose is a tool for defining and running multi-container Docker applications"
-homepage="https://docs.docker.com/compose/"
+description="Fast, isolated development environments using Docker"
+homepage="https://www.docker.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=docker-compose
