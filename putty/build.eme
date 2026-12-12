@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="A terminal integrated SSH/Telnet client"
-homepage="https://www.chiark.greenend.org.uk/~sgtatham/putty/"
+homepage="https://putty.software/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=putty
