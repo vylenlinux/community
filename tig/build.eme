@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Text-mode interface for git"
+description="Text-mode interface for Git."
 homepage="https://jonas.github.io/tig/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
