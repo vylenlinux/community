@@ -1,4 +1,4 @@
-description="Library to provide abstract access to various archives."
+description="Portable and flexible I/O abstraction for archives"
 homepage="https://icculus.org/physfs/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
