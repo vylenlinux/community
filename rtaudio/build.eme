@@ -1,5 +1,5 @@
-description="Set of C++ classes that provide a common API for realtime audio input/output"
-homepage="http://www.music.mcgill.ca/~gary/rtaudio/"
+description="A set of C++ classes that provide a common API for realtime audio input/output."
+homepage="https://github.com/thestk/rtaudio"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rtaudio
