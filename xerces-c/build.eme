@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Apache Xerces-C validating XML parser"
-homepage="https://xerces.apache.org"
+description="A validating XML parser written in a portable subset of C++"
+homepage="https://xerces.apache.org/xerces-c/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xerces-c
