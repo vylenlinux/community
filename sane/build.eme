@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Scanner Access Now Easy - Scanner driver for Linux"
+description="Scanner Access Now Easy"
 homepage="https://gitlab.com/sane-project/backends"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
