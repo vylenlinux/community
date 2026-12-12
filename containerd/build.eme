@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A daemon to control runC"
+description="An open and reliable container runtime"
 homepage="https://containerd.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
