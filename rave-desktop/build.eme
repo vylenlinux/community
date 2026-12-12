@@ -6,7 +6,7 @@ homepage="https://rave.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rave-desktop
-version=1.18.37
+version=1.18.38
 release=1
 source="${name}-${version}.deb::https://cdn.rave.io/${name}/linux/x64/${name}_${version}_amd64.deb"
 
