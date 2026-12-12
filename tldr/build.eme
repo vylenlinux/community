@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="C command-line client for tldr pages"
-homepage="https://github.com/tldr-pages/tldr-c-client"
+description="Command line client for tldr, a collection of simplified man pages."
+homepage="https://github.com/tldr-pages/tldr-python-client"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tldr
