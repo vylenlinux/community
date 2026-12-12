@@ -1,5 +1,5 @@
-description="Portmidi is a cross-platform MIDI input/output library"
-homepage="https://github.com/PortMidi/portmidi"
+description="Cross platform library for interfacing with OS MIDI I/O APIs"
+homepage="https://github.com/portmidi/portmidi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=portmidi
