@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Tools for configuring WireGuard"
+description="next generation secure network tunnel - tools for configuration"
 homepage="https://www.wireguard.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
