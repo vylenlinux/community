@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Direct3D 12 to Vulkan translation library By WineHQ."
-homepage="https://github.com/d3d12/vkd3d"
+description="Direct3D 12 to Vulkan translation library By WineHQ"
+homepage="https://wiki.winehq.org/Vkd3d"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vkd3d
