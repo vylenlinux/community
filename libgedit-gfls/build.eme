@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A module dedicated to file loading and saving"
-homepage="https://github.com/gedit-technology/libgedit-gfls"
+description="File loading and saving library"
+homepage="https://gitlab.gnome.org/World/gedit/libgedit-gfls"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgedit-gfls
