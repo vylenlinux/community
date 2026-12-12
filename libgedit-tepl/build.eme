@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Library that eases the development of GtkSourceView-based text editors and IDEs"
-homepage="https://github.com/gedit-technology/libgedit-tepl"
+homepage="https://gitlab.gnome.org/World/gedit/libgedit-tepl"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgedit-tepl
