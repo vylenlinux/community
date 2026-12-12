@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Compositing manager for X"
-homepage="https://www.x.org/"
+description="Composite window effect manager for X.org"
+homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xcompmgr
