@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GTK3 settings editor adapted to work w/ wlroots-based compositors"
+description="GTK settings editor adapted to work on wlroots-based compositors"
 homepage="https://github.com/nwg-piotr/nwg-look"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
