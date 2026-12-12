@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Dynamic output configuration for Wayland WMs"
-homepage="https://wayland.emersion.fr/kanshi/"
+homepage="https://gitlab.freedesktop.org/emersion/kanshi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kanshi
