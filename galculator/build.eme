@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="GTK+ based scientific calculator"
-homepage="https://sourceforge.net/projects/galculator/"
+description="GTK based scientific calculator"
+homepage="https://github.com/galculator/galculator"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=galculator
