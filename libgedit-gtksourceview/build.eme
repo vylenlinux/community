@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Library that extends GtkTextView"
-homepage="https://www.gedit-technology.net/"
+description="Source code editing widget library"
+homepage="https://gitlab.gnome.org/World/gedit/libgedit-gtksourceview"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libgedit-gtksourceview
