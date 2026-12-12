@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="run-parts from the debianutils package"
-homepage="https://tracker.debian.org/pkg/debianutils"
+description="run scripts or programs in a directory"
+homepage="https://salsa.debian.org/debian/debianutils"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=run-parts
