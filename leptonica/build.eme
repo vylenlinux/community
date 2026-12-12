@@ -1,9 +1,9 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Image processing and analysis applications"
+description="Software that is broadly useful for image processing and image analysis applications"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-homepage="http://www.leptonica.org/"
+homepage="http://www.leptonica.com"
 
 name=leptonica
 version=1.87.0
