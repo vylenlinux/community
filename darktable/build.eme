@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Open source photography workflow application"
-homepage="https://www.darktable.org/"
+description="Utility to organize and develop raw images"
+homepage="https://darktable.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=darktable
