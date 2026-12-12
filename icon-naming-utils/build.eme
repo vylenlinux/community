@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Perl script used for maintaining backwards compatibility with current desktop icon themes"
-homepage="https://tango.freedesktop.org/"
+description="Maps the new names of icons for Tango to the legacy names used by the GNOME and KDE desktops."
+homepage="http://tango.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=icon-naming-utils
