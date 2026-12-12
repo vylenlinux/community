@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Fedora Media Writer - Write Fedora Images to Portable Media"
+description="Fedora Media Writer - write Fedora images to portable media"
 homepage="https://github.com/FedoraQt/MediaWriter"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
