@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Open source search engine library"
-homepage="https://oligarchy.co.uk/xapian.html"
+homepage="https://www.xapian.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xapian-core
