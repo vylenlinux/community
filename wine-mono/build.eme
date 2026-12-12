@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Wine's built-in replacement for Microsoft's .NET Framework"
-homepage="https://github.com/wine-mono/wine-mono"
+homepage="https://gitlab.winehq.org/wine/wine/-/wikis/Wine-Mono"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine-mono
