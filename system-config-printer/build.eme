@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Graphical user interface for CUPS administration"
+description="A CUPS printer configuration tool and status applet"
 homepage="https://github.com/OpenPrinting/system-config-printer"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
