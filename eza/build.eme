@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A modern, maintained replacement for ls (maintained fork of exa)"
+description="A modern replacement for ls (community fork of exa)"
 homepage="https://github.com/eza-community/eza"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
