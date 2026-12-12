@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Download utility that supports HTTP(S), FTP, Bittorrent and MetaLink"
-homepage="https://aria2.sourceforge.net"
+description="Download utility that supports HTTP(S), FTP, BitTorrent, and Metalink"
+homepage="https://aria2.github.io"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=aria2
