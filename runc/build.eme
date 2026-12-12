@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A lightweight universal runtime container"
-homepage="https://github.com/opencontainers/runc"
+description="CLI tool for managing OCI compliant containers"
+homepage="https://runc.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=runc
