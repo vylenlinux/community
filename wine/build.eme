@@ -6,7 +6,7 @@ homepage="https://www.winehq.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine
-version=12.0+rc1
+version=12.0+rc2
 release=1
 
 _version="$(printf "%s" "${version}" | tr '+' '-')"
