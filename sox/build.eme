@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="The Swiss Army knife of sound processing tools"
-homepage="https://sox.sourceforge.net/"
+homepage="https://codeberg.org/sox_ng/sox_ng/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sox
