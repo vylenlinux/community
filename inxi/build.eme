@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Script to get system information"
+description="Full featured CLI system information tool"
 homepage="https://smxi.org/docs/inxi.htm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
