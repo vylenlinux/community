@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Utility to convert markdown to man pages"
+description="A markdown to manpage generator"
 homepage="https://github.com/cpuguy83/go-md2man"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
