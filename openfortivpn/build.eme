@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Client for PPP+SSL VPN tunnel services"
+description="An open implementation of Fortinet's proprietary PPP+SSL VPN solution"
 homepage="https://github.com/adrienverge/openfortivpn"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
