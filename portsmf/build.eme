@@ -1,5 +1,5 @@
-description="Portsmf is <Port Standard MIDI File>, a cross-platform, C++ library for reading and writing Standard MIDI Files"
-homepage="https://codeberg.org/tenacityteam/portsmf"
+description="Portable library for reading/writing Standard MIDI Files"
+homepage="https://sourceforge.net/p/portmedia/wiki/portsmf/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=portsmf
