@@ -1,5 +1,5 @@
-description="Wayland output power management client"
-homepage="https://git.sr.ht/~leon_plickat/wlopm"
+description="Wayland output power management"
+homepage="https://sr.ht/~leon_plickat/wlopm"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wlopm
