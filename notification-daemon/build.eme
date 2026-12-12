@@ -1,4 +1,4 @@
-description="Daemon that displays passive pop-up notifications"
+description="Server implementation of the freedesktop.org desktop notification specification"
 homepage="https://wiki.gnome.org/Attic/NotificationDaemon"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
