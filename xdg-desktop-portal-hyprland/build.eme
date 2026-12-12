@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="xdg-desktop-portal backend for wlroots"
+description="xdg-desktop-portal backend for hyprland"
 homepage="https://github.com/hyprwm/xdg-desktop-portal-hyprland"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
