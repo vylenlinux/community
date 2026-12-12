@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Keyed-Hashing for Message Authentication"
-homepage="https://metacpan.org/release/Digest-HMAC"
+description="Perl Module: Keyed-Hashing for Message Authentication."
+homepage="https://search.cpan.org/dist/Digest-HMAC/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-digest-hmac
