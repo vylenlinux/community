@@ -1,5 +1,5 @@
-description="X11 interface to lm_sensors"
-homepage="http://www.linuxhardware.org/xsensors/"
+description="X11 interface to lm_sensors - Mystro256 fork"
+homepage="https://github.com/Mystro256/xsensors"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xsensors
