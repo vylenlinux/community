@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Compiles finite state machines from regular languages into executable C, C++, Objective-C, or D code"
-homepage="https://github.com/adrian-thurston/colm-suite"
+homepage="https://www.colm.net/open-source/ragel/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ragel
