@@ -1,9 +1,9 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="gedit is the GNOME text editor"
+description="Easy-to-use general-purpose text editor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-homepage="https://wiki.gnome.org/Apps/Gedit"
+homepage="https://gedit-text-editor.org/"
 
 name=gedit
 version=51.1
