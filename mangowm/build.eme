@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Lightweight, high-performance Wayland compositor built on dwl"
+description="Lightweight, feature rich modern wayland compositor"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://mangowm.github.io/"
 
