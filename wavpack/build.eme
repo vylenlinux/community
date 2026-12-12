@@ -1,4 +1,4 @@
-description="Audio compression format with lossless, lossy, and hybrid compression modes"
+description="Audio compression format with lossless, lossy and hybrid compression modes"
 homepage="https://www.wavpack.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
