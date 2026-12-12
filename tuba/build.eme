@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Browse the fediverse"
-homepage="https://tuba.geopjr.dev/"
+description="Browse the Fediverse"
+homepage="https://apps.gnome.org/Tuba/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=tuba
