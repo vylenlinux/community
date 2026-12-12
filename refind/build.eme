@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A fork of the rEFIt boot manager"
+description="An EFI boot manager"
 homepage="https://www.rodsbooks.com/refind/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
