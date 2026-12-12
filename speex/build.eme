@@ -1,5 +1,5 @@
 description="A free codec for free speech"
-homepage="https://gitlab.xiph.org/xiph/speex"
+homepage="https://www.speex.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=speex
