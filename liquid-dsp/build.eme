@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Opensource signal processing library for software-defined radios"
+description="Open-source signal processing library for software-defined radios"
 homepage="https://liquidsdr.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
