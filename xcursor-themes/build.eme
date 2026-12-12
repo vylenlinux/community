@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Redglass and whiteglass animated cursor themes"
-homepage="https://www.x.org/"
+description="X.org Cursor themes"
+homepage="https://xorg.freedesktop.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xcursor-themes
