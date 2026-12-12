@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A media player, streamer, and encoder"
-homepage="https://www.videolan.org/"
+description="Free and open source cross-platform multimedia player and framework"
+homepage="https://www.videolan.org/vlc/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=vlc
