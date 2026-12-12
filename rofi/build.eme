@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A window switcher, Application launcher and dmenu replacement"
-homepage="https://github.com/davatorium/rofi"
+description="A window switcher, application launcher and dmenu replacement"
+homepage="https://davatorium.github.io/rofi"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=rofi
