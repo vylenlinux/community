@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Perl interface to the SHA-1 algorithm"
-homepage="https://metacpan.org/release/Digest-SHA1/"
+description="Perl interface to the SHA-1 Algorithm"
+homepage="https://search.cpan.org/dist/Digest-SHA1/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-digest-sha1
