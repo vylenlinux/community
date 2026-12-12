@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Implementation of Windows DLL's and core"
-homepage="https://dl.winehq.org/wine"
+description="A compatibility layer for running Windows programs"
+homepage="https://www.winehq.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine
