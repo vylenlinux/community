@@ -3,7 +3,7 @@
 # shellcheck disable=SC2034
 description="The ASP.NET Core runtime"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
-homepage="https://dotnet.microsoft.com/en-us/download"
+homepage="https://dotnet.microsoft.com"
 
 name=aspnet-runtime
 version=11.0.101
