@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Dynamic, any to any, pixel format translation library"
+description="Dynamic, any to any, pixel format conversion library"
 homepage="https://gegl.org/babl/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
