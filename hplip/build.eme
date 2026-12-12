@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="HP Linux Imaging and Printing"
-homepage="https://sourceforge.net/projects/hplip"
+description="Drivers for HP DeskJet, OfficeJet, Photosmart, Business Inkjet and some LaserJet"
+homepage="https://hplipopensource.com"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hplip
