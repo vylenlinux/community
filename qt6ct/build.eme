@@ -1,5 +1,5 @@
 description="Qt 6 Configuration Utility"
-homepage="https://github.com/trialuser02/qt6ct"
+homepage="https://www.opencode.net/trialuser/qt6ct"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qt6ct
