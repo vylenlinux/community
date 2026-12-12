@@ -1,4 +1,4 @@
-description="Wayland utils tools"
+description="Wayland tools to display information about current compositor"
 homepage="https://gitlab.freedesktop.org/wayland/wayland-utils"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
