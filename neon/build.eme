@@ -1,4 +1,4 @@
-description="HTTP and WebDAV client library, with a C interface"
+description="HTTP/1.1 and WebDAV client library"
 homepage="https://notroj.github.io/neon/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
