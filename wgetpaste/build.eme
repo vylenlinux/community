@@ -1,5 +1,5 @@
 description="A script that automates pasting to a number of pastebin services"
-homepage="https://github.com/zlin/wgetpaste"
+homepage="https://wgetpaste.zlin.dk/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wgetpaste
