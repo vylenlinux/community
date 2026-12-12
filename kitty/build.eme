@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Kitty is a GPU Accelerated Terminal"
-homepage="https://sw.kovidgoyal.net/kitty/"
+description="A modern, hackable, featureful, OpenGL-based terminal emulator"
+homepage="https://github.com/kovidgoyal/kitty"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=kitty
