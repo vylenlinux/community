@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="PortAudio is a cross-platform, open-source C language library for real-time audio input and output"
-homepage="https://github.com/PortAudio/portaudio"
+description="A free, cross-platform, open source, audio I/O library."
+homepage="https://github.com/portaudio/portaudio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=portaudio
