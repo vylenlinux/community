@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="nwg-shell meta-package"
-homepage="https://github.com/nwg-piotr/nwg-shell"
+description="Installer & meta-package for the nwg-shell project"
+homepage="https://nwg-piotr.github.io/nwg-shell/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=nwg-shell
