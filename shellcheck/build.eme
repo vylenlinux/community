@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Shell script analysis tool, without the 130MB haskell dependencies"
+description="Shell script analysis tool"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://www.shellcheck.net/"
 
