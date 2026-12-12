@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="SQL database server, drop-in replacement for MySQL"
+description="Fast SQL database server, derived from MySQL"
 homepage="https://mariadb.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
