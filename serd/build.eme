@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="serd lightweight C library for RDF syntax"
-homepage="https://download.drobilla.net"
+description="Lightweight C library for RDF syntax supporting reading/ writing Turtle and NTriples"
+homepage="https://drobilla.net/software/serd.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=serd
