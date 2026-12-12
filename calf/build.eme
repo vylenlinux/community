@@ -1,5 +1,5 @@
-description="LV2/DSSI/LADSPA plug-in suite and standalone Jack host"
-homepage="https://calf-studio-gear.org"
+description="LV2 plug-in suite"
+homepage="http://calf-studio-gear.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=calf
