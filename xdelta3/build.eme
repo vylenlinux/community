@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Diff utility for binary files"
-homepage="https://xdelta.org/"
+homepage="https://github.com/jmacd/xdelta"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xdelta3
