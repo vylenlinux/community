@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="libportal provides GIO-style async APIs for most Flatpak portals."
+description="GIO-style async APIs for most Flatpak portals"
 homepage="https://github.com/flatpak/libportal"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
