@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="A Qt configuration tool for labwc"
+description="GUI settings application for labwc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/labwc/labwc-tweaks"
 
