@@ -1,5 +1,5 @@
 description="Utility to manage outputs of a Wayland compositor"
-homepage="https://sr.ht/~emersion/wlr-randr/"
+homepage="https://gitlab.freedesktop.org/emersion/wlr-randr"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wlr-randr
