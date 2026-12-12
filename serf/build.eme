@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="High performance http c client library"
+description="High-performance asynchronous HTTP client library"
 homepage="https://serf.apache.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
