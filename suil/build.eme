@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="suil library for loading and wrapping lv2 plugins UIs"
-homepage="https://gitlab.com/lv2/suil"
+description="A lightweight C library for loading and wrapping LV2 plugin UIs"
+homepage="https://drobilla.net/software/suil.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=suil
