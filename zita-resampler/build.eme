@@ -1,4 +1,4 @@
-description="A C++ library for resampling audio signals (apps)"
+description="A C++ library for resampling audio signals"
 homepage="https://kokkinizita.linuxaudio.org/linuxaudio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
