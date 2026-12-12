@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Color Picker"
-homepage="https://www.gpick.org/"
+description="Advanced color picker written in C++ using GTK+ toolkit"
+homepage="http://www.gpick.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=gpick
