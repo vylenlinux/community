@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="WINE with staging patches"
-homepage="https://gitlab.winehq.org/wine/wine/-/wikis/home"
+description="A compatibility layer for running Windows programs - Staging branch"
+homepage="https://www.wine-staging.com"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine-staging
