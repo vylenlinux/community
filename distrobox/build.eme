@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Use any linux distribution inside your terminal"
-homepage="https://github.com/89luca89/distrobox"
+description="Use any linux distribution inside your terminal."
+homepage="https://distrobox.it"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=distrobox
