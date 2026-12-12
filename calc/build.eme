@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="C-style arbitrary precision calculator"
-homepage="https://www.isthe.com/chongo/tech/comp/calc/index.html"
+description="Arbitrary precision console calculator"
+homepage="https://github.com/lcn2/calc"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=calc
