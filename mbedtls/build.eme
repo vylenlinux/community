@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Cryptographic library for embedded systems"
+description="An open source, portable, easy to use, readable and flexible TLS library"
 homepage="https://tls.mbed.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
