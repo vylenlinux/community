@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Pager that can also be used as a text-based web browser"
-homepage="https://w3m.sourceforge.net/"
+description="Text-based Web browser as well as pager"
+homepage="https://git.sr.ht/~rkta/w3m"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=w3m
