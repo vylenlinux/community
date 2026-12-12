@@ -2,7 +2,7 @@
 
 # shellcheck disable=SC2034
 description="Android platform tools"
-homepage="http://tools.android.com/"
+homepage="https://developer.android.com/tools"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=android-tools
