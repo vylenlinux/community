@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Modern, advanced, portable, multiprotocol bootloader."
-homepage="https://limine-bootloader.org"
+description="Modern, secure, portable, multiprotocol bootloader and boot manager"
+homepage="https://github.com/Limine-Bootloader/Limine"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=limine
