@@ -1,8 +1,8 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="Command line utilities to convert Microsoft Word documents."
-homepage="https://wvware.sourceforge.net/"
+description="MSWord library that can load and parse Word 2000, 97, 95 and 6 file formats"
+homepage="https://github.com/AbiWord/wv"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wv
