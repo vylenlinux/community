@@ -6,7 +6,7 @@ homepage="https://www.jetbrains.com/toolbox-app/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jetbrains-toolbox
-version=3.10.0.90010
+version=3.10.1.90348
 release=1
 
 source="https://download.jetbrains.com/toolbox/${name}-${version}.tar.gz
@@ -17,9 +17,8 @@ build() {
     # shellcheck disable=SC2164
     cd "${name}-${version}"
 
-    for dir in usr/bin "opt/${name}"; do
-        mkdir -p "${PKG}/${dir}"
-    done
+    install -dm755 "${PKG}/usr/bin" \
+        "${PKG}/opt/${name}"
 
     install -Dm644 "${SRC}/${name}.desktop" -t "${PKG}/usr/share/applications/"
     install -Dm644 "${SRC}/icon.svg" "${PKG}/usr/share/icons/hicolor/scalable/apps/${name}.svg"
