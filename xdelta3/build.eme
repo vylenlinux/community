@@ -6,7 +6,7 @@ homepage="https://github.com/jmacd/xdelta"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xdelta3
-version=3.2.2
+version=3.3.0
 release=1
 source="https://github.com/jmacd/xdelta/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -15,10 +15,14 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DBUILD_SHARED_LIBS=ON \
+        \
         -DXD3_ARMOR=OFF \
+        \
         -Wno-author
 
     cmake --build build
