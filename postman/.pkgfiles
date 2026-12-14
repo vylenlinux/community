@@ -707,7 +707,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/services/crx/
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_automation-testing_lib_host_index_js-839662ca08e12e17.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_automation-testing_utils_promise_js-67deb1fdb549cc64.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_devtoolsInstaller_js-8bc74ee454401526.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/services_file-system_FileSystemService_js-26ab243a6c7d57c3.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/services_file-system_FileSystemService_js-56fee0089e89f6e3.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_git_GitResolver_js-dcb31d1e55c22f23.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_interceptorBridgeInstaller_js-42bcce2bc722f812.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/services_workingDirManager_js-34b87dd9cfe66f18.min.js
