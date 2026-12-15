@@ -6,7 +6,7 @@ homepage="https://www.zetetic.net/sqlcipher/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sqlcipher
-version=4.21.0
+version=4.22.0
 release=1
 
 source="https://www.zetetic.net/downloads/${name}/verify/${version}/${name}-${version}.zip
@@ -53,11 +53,11 @@ build() {
     make
     make DESTDIR="${PKG}" install
 
-    mv "${PKG}/usr/bin/sqlite3" "${PKG}/usr/bin/sqlcipher"
+    mv "${PKG}/usr/bin/sqlite3" "${PKG}/usr/bin/${name}"
 
-    install -d "${PKG}/usr/include/sqlcipher"
-    mv "${PKG}/usr/include/sqlite3.h" -t "${PKG}/usr/include/sqlcipher/"
-    mv "${PKG}/usr/include/sqlite3ext.h" -t "${PKG}/usr/include/sqlcipher/"
+    install -d "${PKG}/usr/include/${name}"
+    mv "${PKG}/usr/include/sqlite3.h" -t "${PKG}/usr/include/${name}/"
+    mv "${PKG}/usr/include/sqlite3ext.h" -t "${PKG}/usr/include/${name}/"
 
     # Fix TCL module: rename to match old package layout and fix soname
     sqlite_version="$(sed -n 's/#define SQLITE_VERSION *"\(.*\)"/\1/p' sqlite3.h)"
@@ -67,14 +67,14 @@ build() {
 
     # Install sqlcipher man page instead of sqlite3
     rm "${PKG}/usr/share/man/man1/sqlite3.1"
-    install -Dm644 sqlcipher.1 -t "${PKG}/usr/share/man/man1/"
+    install -Dm644 "${name}.1" -t "${PKG}/usr/share/man/man1/"
 
     # Fix pkg-config file: rename and update references
-    mv "${PKG}/usr/lib/pkgconfig/sqlite3.pc" "${PKG}/usr/lib/pkgconfig/sqlcipher.pc"
+    mv "${PKG}/usr/lib/pkgconfig/sqlite3.pc" "${PKG}/usr/lib/pkgconfig/${name}.pc"
 
     # shellcheck disable=SC2016
-    sed -i \
+    sed \
         -e 's/-lsqlite3/-lsqlcipher/g' \
         -e 's|includedir=.*|includedir=${prefix}/include/sqlcipher|' \
-    "${PKG}/usr/lib/pkgconfig/sqlcipher.pc"
+    -i "${PKG}/usr/lib/pkgconfig/${name}.pc"
 }

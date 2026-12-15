@@ -8,5 +8,5 @@ repo = "%(name)"
 [version.filter]
 exclude = [
     '^v.*-beta.*$',
-    '^v.*-rc$'
+    '^v.*-rc.*$'
 ]
