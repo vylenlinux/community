@@ -5,4 +5,4 @@ provider = "repology"
 package = "%(name)"
 
 [version.filter]
-include = ['^[0-9]{1,2}\.[0-9]{1,2}\.[0-9]$']
+include = ['^[0-9]{2}\.[0-9]{2}\.[0-9]$']
