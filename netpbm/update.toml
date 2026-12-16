@@ -1,2 +1,8 @@
 name = "netpbm"
-provider = "manual"
+provider = "repology"
+
+[source]
+package = "%(name)"
+
+[version.filter]
+include = ['^[0-9]{1,2}\.[0-9]{1,2}\.[0-9]$']
