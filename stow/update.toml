@@ -1,5 +1,6 @@
 name = "stow"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "stow"
+[ftp]
+url = "https://ftp.gnu.org/gnu/%(name)/"
+filename = "%(name)-%(version).tar.gz"
