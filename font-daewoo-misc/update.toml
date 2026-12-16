@@ -1,5 +1,6 @@
 name = "font-daewoo-misc"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "font-daewoo-misc"
+[ftp]
+url = "https://xorg.freedesktop.org/archive/individual/font/"
+filename = "%(name)-%(version).tar.xz"
