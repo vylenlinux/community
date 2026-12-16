@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="A userspace utility for testing the memory subsystem for faults"
 homepage="https://pyropus.ca./software/memtester/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,12 +8,13 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=memtester
 version=4.7.1
 release=1
-source="http://pyropus.ca/software/memtester/old-versions/${name}-${version}.tar.gz"
+source="https://pyropus.ca./software/${name}/old-versions/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
-	export CFLAGS="$CFLAGS -Wno-incompatible-pointer-types"
-	make
-	install -D -m755 memtester "${PKG}/usr/bin/memtester"
-	install -D -m644 memtester.8 "${PKG}/usr/share/man/man8/memtester.8"
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+    make
+
+    install -Dm755 "${name}" -t "${PKG}/usr/bin/"
+    install -Dm644 "${name}.8" -t "${PKG}/usr/share/man/man8/"
 }

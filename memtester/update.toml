@@ -1,5 +1,6 @@
 name = "memtester"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "memtester"
+[ftp]
+url = "https://pyropus.ca./software/%(name)/old-versions/"
+filename = "%(name)-%(version).tar.gz"
