@@ -6,7 +6,7 @@ homepage="https://www.qemu.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qemu-guest-agent
-version=11.1.4
+version=11.2.0
 release=1
 
 source="https://github.com/qemu/qemu/archive/v${version}/qemu-${version}.tar.gz
@@ -19,6 +19,7 @@ build() {
     ./configure \
         --prefix=/usr \
         --sysconfdir=/etc \
+        \
         --enable-guest-agent \
         --disable-docs
 
