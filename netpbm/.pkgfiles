@@ -420,7 +420,3 @@ drwxr-xr-x root/root    usr/share/netpbm/
 -rw-r--r-- root/root    usr/share/netpbm/palmgray4.map
 -rw-r--r-- root/root    usr/share/netpbm/pcxstd.ppm
 -rw-r--r-- root/root    usr/share/netpbm/rgb.txt
-drwxr-xr-x root/root    usr/sharedlink/
-lrwxrwxrwx root/root    usr/sharedlink/libnetpbm.so -> ../lib/libnetpbm.so.11
-drwxr-xr-x root/root    usr/staticlink/
--rw-r--r-- root/root    usr/staticlink/libnetpbm.a

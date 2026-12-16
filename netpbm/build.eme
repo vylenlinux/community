@@ -26,4 +26,7 @@ build() {
 
     install -Dm755 "${SRC}/pgmtopbm" -t "${PKG}/usr/bin/"
     ln -s /usr/lib/libnetpbm.so.11 "${PKG}/usr/lib/libnetpbm.so"
+
+    rm -rf "${PKG}/usr/sharedlink" \
+        "${PKG}/usr/staticlink"
 }
