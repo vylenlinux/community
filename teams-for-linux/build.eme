@@ -24,7 +24,7 @@ build() {
     install -dm755 "${PKG}/opt" \
         "${PKG}/usr/bin"
 
-    cp -r --preserve=mode dist/linux-unpacked "${PKG}/opt/${name}"
+    mv dist/linux-unpacked "${PKG}/opt/${name}"
     install -Dm644 "${SRC}/${name}.desktop" -t "${PKG}/usr/share/applications/"
 
     for _icon in build/icons/*.png; do
