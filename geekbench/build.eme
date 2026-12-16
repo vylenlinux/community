@@ -6,7 +6,7 @@ homepage="https://www.geekbench.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=geekbench
-version=7.1.1
+version=7.1.2
 release=1
 source="${name}-${version}.tar.gz::https://cdn.geekbench.com/Geekbench-${version}-Linux.tar.gz"
 
