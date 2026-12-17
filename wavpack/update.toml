@@ -1,5 +1,6 @@
 name = "wavpack"
-provider = "repology"
+provider = "github"
 
 [source]
-package = "wavpack"
+owner = "dbry"
+repo = "%(name)"

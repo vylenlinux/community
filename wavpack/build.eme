@@ -1,3 +1,6 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Audio compression format with lossless, lossy and hybrid compression modes"
 homepage="https://www.wavpack.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
@@ -5,16 +8,17 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=wavpack
 version=5.9.0
 release=1
-
-source="https://www.wavpack.com/$name-$version.tar.xz"
+source="https://github.com/dbry/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
-	./configure --prefix=/usr \
-		--sysconfdir=/etc \
-		--mandir=/usr/share/man \
-		--infodir=/usr/share/info \
-		--disable-static
-	make
-	make DESTDIR=$PKG install
+    # shellcheck disable=SC2164
+    cd "WavPack-${version}"
+    autoreconf -fi
+
+    ./configure \
+        --prefix=/usr \
+        --disable-static
+
+    make
+    make DESTDIR="${PKG}" install
 }
