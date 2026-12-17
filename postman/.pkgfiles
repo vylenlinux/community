@@ -676,8 +676,6 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-co
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_circular-json_build_circular-json_node_js-938c95a712e10350.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman-runtime_lib_sync_recursive_package_json_-common_services_RuntimeExecutio-c42333-7b82b16734a45d17.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman-runtime_lib_sync_recursive_package_json_-mock-server-runtime_electron-br-a5861f-27b9a3796dbe4d33.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman_runtime_websocket-client_dist_index_js-_b58d-3abc5a6c8a7122dd.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman_runtime_websocket-client_dist_index_js-_eef3-2bea8eff96f8507e.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_shell-env_index_js-c9f486066ac99cb7.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/package-resolver-from-map.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/package.json
@@ -764,7 +762,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/tracing/
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_performance-test_data-sink_js-node_modules_lodash_cloneDeep_js-n-d9d460-f68220bb2a87f2b6.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_protobufjs_ext_descriptor_index_js-node_modules_long_umd_index_j-60ce52-a7d2bdd826c7d1ba.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_protobufjs_ext_descriptor_index_js-node_modules_long_umd_index_j-d78f63-f870f3ea1767c996.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_dist_server-methods_node_js-node_modules_postman_runtime-8cdf6f-281100a2f49be6b1.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_dist_server-methods_node_js-node_modules_postman_runtime-8cdf6f-c38dba44c56390c3.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_grpc-client_dist_index_js-_49f6-353547ee4da41f09.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_grpc-client_dist_index_js-_f4c6-74ebd91179778960.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_grpc-utils_dist_index_js-_17d2-db4117fc25700a00.min.js
@@ -772,12 +770,14 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/tracing/
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_mqtt-client_dist_index_js-_6742-c4f6f8a5c249b516.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_mqtt-client_dist_index_js-_df61-c2df245fe0b3448a.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_mqtt-utils_node_modules_file-type_index_js-ac784f43036fe9b6.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_platform_dist_platform_node_cjs-59c581eae4f78659.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_platform_dist_platform_node_cjs-a9d598d1ef0b3dcd.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_platform_node_modules_mime-types_index_js-2bb04140e1a8ce77.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_runtime-rpc_dist_index_js-16f5eb6740732fa4.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_runtime-rpc_dist_index_js-b3ff3caa1efbfb24.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_socket_io-client_dist_index_js-_15b2-98480d745b3a90f8.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_socket_io-client_dist_index_js-_4947-64318fc19f1bdde7.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_v3_import_dist_node_js-17d21beb1f95d53d.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_websocket-client_dist_index_js-_b58d-cc915abd9aa0cb34.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_runtime_websocket-client_dist_index_js-_eef3-0636c1005b6f3ebf.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_v3_import_dist_node_js-990987a550134d2f.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_semver_semver_js-43b475ad79cb577a.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_shell-env_index_js-0bab7a03514aff74.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_side-channel_index_js-4d69715d833ef2be.min.js
