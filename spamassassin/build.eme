@@ -6,7 +6,7 @@ homepage="https://spamassassin.apache.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=spamassassin
-version=4.0.2
+version=4.0.3
 release=1
 source="${name}-${version}.tar.bz2::https://www.apache.org/dist/${name}/source/Mail-SpamAssassin-${version}.tar.bz2"
 
