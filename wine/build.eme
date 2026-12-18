@@ -6,11 +6,11 @@ homepage="https://www.winehq.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=wine
-version=12.0+rc2
+version=12.0+rc3
 release=1
 
 _version="$(printf "%s" "${version}" | tr '+' '-')"
-source="https://dl.winehq.org/${name}/source/${version%%+*}/${name}-${_version}.tar.xz"
+source="${name}-${version}.tar.xz::https://dl.winehq.org/${name}/source/${version%%+*}/${name}-${_version}.tar.xz"
 #source="https://dl.winehq.org/${name}/source/${version%%.*}.x/${name}-${version}.tar.xz"
 
 build() {
