@@ -16,16 +16,13 @@ build() {
         -DCMAKE_INSTALL_LIBDIR=lib \
         \
         -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_SKIP_INSTALL_RPATH=ON \
         \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         \
         -DCHANNEL_URBDRC_CLIENT=ON \
-        -DCMAKE_SKIP_INSTALL_RPATH=ON \
-        \
         -DPROXY_PLUGINDIR="/usr/lib/${name}/server/proxy/plugins" \
-        \
-        -DRDTK_FORCE_STATIC_BUILD=ON \
         -DUWAC_FORCE_STATIC_BUILD=ON \
         \
         -DWITH_ALSA=ON \
