@@ -6,7 +6,7 @@ homepage="https://github.com/Syllo/nvtop"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=nvtop
-version=3.4.0
+version=4.0.0
 release=1
 source="https://github.com/Syllo/${name}/archive/${version}/${name}-${version}.tar.gz"
 
