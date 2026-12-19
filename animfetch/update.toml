@@ -2,5 +2,5 @@ name = "animfetch"
 provider = "github"
 
 [source]
-owner = "Andrew-Velox"
+owner = "Axenith"
 repo = "%(name)"

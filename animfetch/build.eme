@@ -2,13 +2,13 @@
 
 # shellcheck disable=SC2034
 description="Animated system fetch that stays pinned above your shell while you work."
-homepage="https://github.com/Andrew-Velox/animfetch"
+homepage="https://github.com/Axenith/animfetch"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=animfetch
 version=0.3.1
 release=1
-source="${name}-${version}.tar.gz::https://github.com/Andrew-Velox/${name}/archive/refs/tags/v${version}.tar.gz"
+source="${name}-${version}.tar.gz::https://github.com/Axenith/${name}/archive/refs/tags/v${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
