@@ -1,0 +1,5 @@
+name = "pkgtui"
+provider = "crates"
+
+[source]
+crate = "pkgtui"
