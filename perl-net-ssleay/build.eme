@@ -6,7 +6,7 @@ homepage="https://metacpan.org/release/Net-SSLeay"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=perl-net-ssleay
-version=1.98
+version=2.00
 release=1
 source="${name}-${version}.tar.gz::https://cpan.metacpan.org/authors/id/C/CH/CHRISN/Net-SSLeay-${version}.tar.gz"
 
