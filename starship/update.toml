@@ -1,5 +1,6 @@
 name = "starship"
-provider = "crates"
+provider = "github"
 
 [source]
-crate = "starship"
+owner = "%(name)"
+repo = "%(name)"
