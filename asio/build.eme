@@ -6,11 +6,11 @@ homepage="https://think-async.com/Asio/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=asio
-version=1.39.0
+version=1.40.0
 release=1
 
 _version="$(printf '%s' "${version}" | tr '.' '-')"
-source="${name}-${version}.tar.gz::https://github.com/chriskohlhoff/${name}/archive/refs/tags/${name}-${_version}.tar.gz"
+source="https://github.com/chriskohlhoff/${name}/archive/${name}-${_version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
@@ -19,8 +19,6 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --sysconfdir=/etc \
-        --localstatedir=/var \
         --with-openssl
 
     make
