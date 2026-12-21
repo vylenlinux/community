@@ -1,8 +1,10 @@
 name = "netpbm"
-provider = "repology"
+provider = "html"
 
-[source]
-package = "%(name)"
+[html]
+url = "https://svn.code.sf.net/p/%(name)/code/advanced/version.mk"
+selector = "body"
+version_regex = 'NETPBM_MAJOR_RELEASE *= *([0-9]+[\s\S]*?NETPBM_MINOR_RELEASE *= *[0-9]+[\s\S]*?NETPBM_POINT_RELEASE *= *[0-9]+)'
 
-[version.filter]
-include = ['^[0-9]{2}\.[0-9]{2}\.[0-9]$']
+[version.normalize]
+replace = { "\nNETPBM_MINOR_RELEASE = " = ".", "\nNETPBM_POINT_RELEASE = " = "." }
