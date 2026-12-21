@@ -1,6 +1,9 @@
 name = "run-parts"
-provider = "ftp"
+provider = "gitlab"
 
-[ftp]
-url = "http://deb.debian.org/debian/pool/main/d/debianutils/"
-filename = "debianutils_%(version).tar.xz"
+[source]
+instance = "https://salsa.debian.org/"
+project = "debian/debianutils"
+
+[version.normalize]
+strip_prefix = "debian/"
