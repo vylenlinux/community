@@ -6,14 +6,17 @@ homepage="https://github.com/jedisct1/libsodium"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=libsodium
-version=1.0.22
+version=1.0.23
 release=1
-source="https://download.libsodium.org/${name}/releases/${name}-${version}.tar.gz"
+source="https://github.com/jedisct1/${name}/archive/${version}-RELEASE/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "${name}-${version}"
-    ./configure --prefix=/usr
+    cd "${name}-${version}-RELEASE"
+
+    ./configure \
+        --prefix=/usr \
+        --disable-static
 
     make
     make DESTDIR="${PKG}" install
