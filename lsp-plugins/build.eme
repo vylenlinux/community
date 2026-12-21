@@ -6,9 +6,9 @@ homepage="https://lsp-plug.in/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=lsp-plugins
-version=1.2.37
+version=1.2.38
 release=1
-source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/refs/tags/${version}.tar.gz"
+source="https://github.com/${name}/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
