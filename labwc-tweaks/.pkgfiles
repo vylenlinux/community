@@ -1,4 +1,4 @@
-drwxr-xr-x root/root    usr/
+    drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/labwc-tweaks
 drwxr-xr-x root/root    usr/share/
@@ -37,6 +37,7 @@ drwxr-xr-x root/root    usr/share/labwc-tweaks/translations/
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_kk.qm
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_ko.qm
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_lt.qm
+-rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_lv.qm
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_ms.qm
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_nl.qm
 -rw-r--r-- root/root    usr/share/labwc-tweaks/translations/labwc-tweaks_pa.qm
