@@ -1,18 +1,17 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Implementations of SIMD instruction sets"
 homepage="https://github.com/simd-everywhere/simde"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=simde
-version=0.8.2
+version=0.8.4
 release=1
-source="$name-$version.tar.gz::https://github.com/simd-everywhere/simde/archive/v$version/$name-v$version.tar.gz"
+source="https://github.com/simd-everywhere/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-	# Fix build with znver4 or newer
-	export CFLAGS="$CFLAGS -march=x86-64"
-	export CXXFLAGS="$CFLAGS"
-
- 	vylen-meson build $name-$version -Db_lto=false
+ 	vylen-meson "${name}-${version}" build
 	meson compile -C build
-	DESTDIR=$PKG meson install --no-rebuild -C build
+	DESTDIR="${PKG}" meson install --no-rebuild -C build
 }

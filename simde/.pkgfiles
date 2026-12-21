@@ -383,11 +383,13 @@ drwxr-xr-x root/root    usr/include/simde/x86/avx512/
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/dpwssd.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/dpwssds.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/expand.h
+-rw-r--r-- root/root    usr/include/simde/x86/avx512/expandloadu.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/extract.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fixupimm.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fixupimm_round.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/flushsubnormal.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fmadd.h
+-rw-r--r-- root/root    usr/include/simde/x86/avx512/fmaddsub.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fmsub.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fnmadd.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/fnmsub.h
@@ -455,6 +457,7 @@ drwxr-xr-x root/root    usr/include/simde/x86/avx512/
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/srlv.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/store.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/storeu.h
+-rw-r--r-- root/root    usr/include/simde/x86/avx512/stream.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/sub.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/subs.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/ternarylogic.h
@@ -465,6 +468,7 @@ drwxr-xr-x root/root    usr/include/simde/x86/avx512/
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/unpacklo.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/xor.h
 -rw-r--r-- root/root    usr/include/simde/x86/avx512/xorsign.h
+-rw-r--r-- root/root    usr/include/simde/x86/bmi.h
 -rw-r--r-- root/root    usr/include/simde/x86/clmul.h
 -rw-r--r-- root/root    usr/include/simde/x86/f16c.h
 -rw-r--r-- root/root    usr/include/simde/x86/fma.h
