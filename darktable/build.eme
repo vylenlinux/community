@@ -6,7 +6,7 @@ homepage="https://darktable.org"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=darktable
-version=5.6.2
+version=5.8.0
 release=1
 source="https://github.com/${name}-org/${name}/releases/download/release-${version}/${name}-${version}.tar.xz"
 
@@ -15,9 +15,12 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=/usr/lib \
         -DCMAKE_INSTALL_LIBEXECDIR=/usr/lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
         -DUSE_LIBSECRET=ON \
         -DUSE_LUA=ON \
         -DUSE_COLORD=ON \
@@ -28,7 +31,9 @@ build() {
         -DBUILD_NOISE_TOOLS=ON \
         -DRAWSPEED_ENABLE_LTO=ON \
         -DUSE_GMIC=OFF \
-        -DDONT_USE_INTERNAL_LUA=OFF
+        -DDONT_USE_INTERNAL_LUA=OFF \
+        \
+        -Wno-author
 
     cmake --build build
     DESTDIR="${PKG}" cmake --install build
