@@ -6,18 +6,23 @@ homepage="https://github.com/qpdf/qpdf"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=qpdf
-version=12.4.3
+version=12.4.4
 release=1
-source="${name}-${version}.tar.gz::https://github.com/${name}/${name}/archive/v${version}.tar.gz"
+source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
+        \
+        -DBUILD_STATIC_LIBS=OFF \
+        \
         -Wno-author
 
     cmake --build build

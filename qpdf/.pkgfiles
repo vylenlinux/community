@@ -85,10 +85,9 @@ drwxr-xr-x root/root    usr/lib/cmake/qpdf/
 -rw-r--r-- root/root    usr/lib/cmake/qpdf/libqpdfTargets.cmake
 -rw-r--r-- root/root    usr/lib/cmake/qpdf/qpdfConfig.cmake
 -rw-r--r-- root/root    usr/lib/cmake/qpdf/qpdfConfigVersion.cmake
--rw-r--r-- root/root    usr/lib/libqpdf.a
 lrwxrwxrwx root/root    usr/lib/libqpdf.so -> libqpdf.so.30
-lrwxrwxrwx root/root    usr/lib/libqpdf.so.30 -> libqpdf.so.30.4.3
--rwxr-xr-x root/root    usr/lib/libqpdf.so.30.4.3
+lrwxrwxrwx root/root    usr/lib/libqpdf.so.30 -> libqpdf.so.30.4.4
+-rwxr-xr-x root/root    usr/lib/libqpdf.so.30.4.4
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/libqpdf.pc
 drwxr-xr-x root/root    usr/share/
