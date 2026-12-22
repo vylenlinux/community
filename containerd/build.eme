@@ -6,7 +6,7 @@ homepage="https://containerd.io/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=containerd
-version=2.4.3
+version=2.4.4
 release=1
 source="https://github.com/${name}/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
@@ -24,7 +24,7 @@ build() {
 
     make \
         VERSION="v${version}" \
-        REVISION=4c315d1b6e22360ebab31214e9e4302f503988df \
+        REVISION=575b6ec1f834632945ce544c157809932e75af95 \
         BUILDMODE=pie
 
     make VERSION="v${version}" man
