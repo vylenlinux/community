@@ -6,7 +6,7 @@ homepage="https://www.postman.com"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=postman
-version=12.42.1
+version=12.42.2
 release=1
 
 source="${name}-${version}.tar.gz::https://dl.pstmn.io/download/version/${version}/linux64
