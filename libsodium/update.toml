@@ -1,6 +1,0 @@
-name = "libsodium"
-provider = "ftp"
-
-[ftp]
-url = "https://download.libsodium.org/%(name)/releases/"
-filename = "%(name)-%(version).tar.gz"
