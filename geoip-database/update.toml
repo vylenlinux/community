@@ -1,5 +1,2 @@
 name = "geoip-database"
-provider = "repology"
-
-[source]
-package = "%(name)"
+provider = "manual"

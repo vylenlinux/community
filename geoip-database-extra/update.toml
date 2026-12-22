@@ -1,6 +1,3 @@
 name = "geoip-database-extra"
-provider = "repology"
+provider = "manual"
 dedup_key = "geoip-database"
-
-[source]
-package = "geoip-database"
