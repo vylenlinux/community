@@ -2,18 +2,15 @@ drwxr-xr-x root/root    etc/
 drwxr-xr-x root/root    etc/scim/
 -rw-r--r-- root/root    etc/scim/config
 -rw-r--r-- root/root    etc/scim/global
+drwxr-xr-x root/root    etc/xdg/
+drwxr-xr-x root/root    etc/xdg/autostart/
+-rw-r--r-- root/root    etc/xdg/autostart/scim.desktop
 drwxr-xr-x root/root    usr/
 drwxr-xr-x root/root    usr/bin/
 -rwxr-xr-x root/root    usr/bin/scim
 -rwxr-xr-x root/root    usr/bin/scim-config-agent
--rwxr-xr-x root/root    usr/bin/scim-im-agent
--rwxr-xr-x root/root    usr/bin/scim-setup
 drwxr-xr-x root/root    usr/include/
 drwxr-xr-x root/root    usr/include/scim-1.0/
-drwxr-xr-x root/root    usr/include/scim-1.0/gtk/
--rw-r--r-- root/root    usr/include/scim-1.0/gtk/scimkeyselection.h
--rw-r--r-- root/root    usr/include/scim-1.0/gtk/scimstringview.h
--rw-r--r-- root/root    usr/include/scim-1.0/gtk/scimtrayicon.h
 -rw-r--r-- root/root    usr/include/scim-1.0/scim.h
 -rw-r--r-- root/root    usr/include/scim-1.0/scim_attribute.h
 -rw-r--r-- root/root    usr/include/scim-1.0/scim_backend.h
@@ -60,64 +57,49 @@ drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/
--rw-r--r-- root/root    usr/lib/gtk-3.0/3.0.0/immodules/im-scim.a
 -rwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/im-scim.so
--rw-r--r-- root/root    usr/lib/libscim-1.0.a
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.8.2.6
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.8 -> libscim-1.0.so.8.2.6
--rwxr-xr-x root/root    usr/lib/libscim-1.0.so.8.2.6
--rw-r--r-- root/root    usr/lib/libscim-gtkutils-1.0.a
-lrwxrwxrwx root/root    usr/lib/libscim-gtkutils-1.0.so -> libscim-gtkutils-1.0.so.8.2.6
-lrwxrwxrwx root/root    usr/lib/libscim-gtkutils-1.0.so.8 -> libscim-gtkutils-1.0.so.8.2.6
--rwxr-xr-x root/root    usr/lib/libscim-gtkutils-1.0.so.8.2.6
--rw-r--r-- root/root    usr/lib/libscim-x11utils-1.0.a
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.8.2.6
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.8 -> libscim-x11utils-1.0.so.8.2.6
--rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.8.2.6
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.11 -> libscim-1.0.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libscim-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-1.0.so -> libscim-candidates-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-1.0.so.11 -> libscim-candidates-1.0.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libscim-candidates-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-kimpanel-1.0.so -> libscim-candidates-kimpanel-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-kimpanel-1.0.so.11 -> libscim-candidates-kimpanel-1.0.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libscim-candidates-kimpanel-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-x11-1.0.so -> libscim-candidates-x11-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-candidates-x11-1.0.so.11 -> libscim-candidates-x11-1.0.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libscim-candidates-x11-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.11 -> libscim-x11utils-1.0.so.11.0.0
+-rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.11.0.0
 drwxr-xr-x root/root    usr/lib/pkgconfig/
--rw-r--r-- root/root    usr/lib/pkgconfig/scim-gtkutils.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim-x11utils.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim.pc
+drwxr-xr-x root/root    usr/lib/qt6/
+drwxr-xr-x root/root    usr/lib/qt6/plugins/
+drwxr-xr-x root/root    usr/lib/qt6/plugins/platforminputcontexts/
+-rwxr-xr-x root/root    usr/lib/qt6/plugins/platforminputcontexts/libscimqtinputcontextplugin.so
 drwxr-xr-x root/root    usr/lib/scim-1.0/
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Config/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/Config/simple.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Config/simple.so
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/Config/socket.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Config/socket.so
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Filter/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/Filter/sctc.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Filter/sctc.so
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/FrontEnd/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/FrontEnd/socket.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/FrontEnd/socket.so
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/FrontEnd/x11.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/FrontEnd/x11.so
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Helper/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/Helper/setup.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/Helper/setup.so
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/IMEngine/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/IMEngine/rawcode.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/IMEngine/rawcode.so
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/IMEngine/socket.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/IMEngine/socket.so
-drwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/SetupUI/
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/SetupUI/aaa-frontend-setup.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/SetupUI/aaa-frontend-setup.so
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/SetupUI/aaa-imengine-setup.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/SetupUI/aaa-imengine-setup.so
--rw-r--r-- root/root    usr/lib/scim-1.0/1.4.0/SetupUI/panel-gtk-setup.a
--rwxr-xr-x root/root    usr/lib/scim-1.0/1.4.0/SetupUI/panel-gtk-setup.so
+drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/
+drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/Config/
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/Config/simple.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/Config/socket.so
+drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/Filter/
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/Filter/hanconv.so
+drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/FrontEnd/
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/FrontEnd/socket.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/FrontEnd/wayland.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/FrontEnd/x11.so
+drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/rawcode.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/socket.so
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-helper-launcher
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-helper-manager
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-launcher
--rwxr-xr-x root/root    usr/lib/scim-1.0/scim-panel-gtk
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/applications/
--rw-r--r-- root/root    usr/share/applications/scim-setup.desktop
-drwxr-xr-x root/root    usr/share/control-center-2.0/
-drwxr-xr-x root/root    usr/share/control-center-2.0/capplets/
--rw-r--r-- root/root    usr/share/control-center-2.0/capplets/scim-setup.desktop
+-rw-r--r-- root/root    usr/share/applications/scim-virtual-keyboard.desktop
 drwxr-xr-x root/root    usr/share/locale/
 drwxr-xr-x root/root    usr/share/locale/as/
 drwxr-xr-x root/root    usr/share/locale/as/LC_MESSAGES/
@@ -200,8 +182,12 @@ drwxr-xr-x root/root    usr/share/locale/zh_CN/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/zh_TW/
 drwxr-xr-x root/root    usr/share/locale/zh_TW/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/zh_TW/LC_MESSAGES/scim.mo
+drwxr-xr-x root/root    usr/share/man/
+drwxr-xr-x root/root    usr/share/man/man1/
+-rw-r--r-- root/root    usr/share/man/man1/scim-config-agent.1.gz
+-rw-r--r-- root/root    usr/share/man/man1/scim.1.gz
 drwxr-xr-x root/root    usr/share/pixmaps/
--rw-r--r-- root/root    usr/share/pixmaps/scim-setup.png
+-rw-r--r-- root/root    usr/share/pixmaps/scim.png
 drwxr-xr-x root/root    usr/share/scim/
 drwxr-xr-x root/root    usr/share/scim/icons/
 -rw-r--r-- root/root    usr/share/scim/icons/down.png
@@ -209,6 +195,13 @@ drwxr-xr-x root/root    usr/share/scim/icons/
 -rw-r--r-- root/root    usr/share/scim/icons/full-punct.png
 -rw-r--r-- root/root    usr/share/scim/icons/half-letter.png
 -rw-r--r-- root/root    usr/share/scim/icons/half-punct.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-jp-sc.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-jp-tc.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-sc-jp.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-sc-tc.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-tc-jp.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv-tc-sc.png
+-rw-r--r-- root/root    usr/share/scim/icons/hanconv.png
 -rw-r--r-- root/root    usr/share/scim/icons/help.png
 -rw-r--r-- root/root    usr/share/scim/icons/keyboard.png
 -rw-r--r-- root/root    usr/share/scim/icons/left.png
@@ -217,9 +210,6 @@ drwxr-xr-x root/root    usr/share/scim/icons/
 -rw-r--r-- root/root    usr/share/scim/icons/pin-up.png
 -rw-r--r-- root/root    usr/share/scim/icons/rawcode.png
 -rw-r--r-- root/root    usr/share/scim/icons/right.png
--rw-r--r-- root/root    usr/share/scim/icons/sctc-sc-to-tc.png
--rw-r--r-- root/root    usr/share/scim/icons/sctc-tc-to-sc.png
--rw-r--r-- root/root    usr/share/scim/icons/sctc.png
 -rw-r--r-- root/root    usr/share/scim/icons/setup.png
 -rw-r--r-- root/root    usr/share/scim/icons/trademark.png
 -rw-r--r-- root/root    usr/share/scim/icons/up.png
