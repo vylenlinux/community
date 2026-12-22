@@ -6,23 +6,22 @@ homepage="https://www.gnu.org/software/screen/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=screen
-version=5.0.3
+version=5.0.4
 release=1
 backup="etc/screenrc"
-source="https://downloads.sourceforge.net/project/vylen/sources/${name}/${name}-${version}.tar.xz"
+source="https://ftp.gnu.org/gnu/${name}/${name}-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
-    cd "${name}-${version}/src"
-    NOCONFIGURE=1 ./autogen.sh
+    cd "${name}-${version}"
+    ./autogen.sh
 
     ./configure \
         --prefix=/usr \
         --infodir=/usr/share/info \
         --mandir=/usr/share/man \
-        --with-socket-dir=/run/screen \
-        --with-pty-group=5 \
-        --with-sys-screenrc=/etc/screenrc
+        \
+        --with-pty-group=5
 
     sed "s%/usr/local/etc/screenrc%/etc/screenrc%" -i etc/*
     sed "s%/usr/local/etc/screenrc%/etc/screenrc%" -i doc/*
@@ -33,6 +32,6 @@ build() {
     do_pam "${name}"
     do_tmpfiles "${name}"
 
-    chmod 755 "${PKG}/usr/bin/screen-${version}"
+    chmod 755 "${PKG}/usr/bin/${name}-${version}"
     install -Dm644 etc/etcscreenrc "${PKG}/etc/screenrc"
 }
