@@ -94,7 +94,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/assets/
 -rw-r--r-- root/root    opt/postman/app/resources/app/common_utils_accessProxy_agent_js-84e54ba1569be038.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/config.json
 -rw-r--r-- root/root    opt/postman/app/resources/app/data-sink.js
--rw-r--r-- root/root    opt/postman/app/resources/app/dataset-daemon-service-ee30271eb39d2dce.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/dataset-daemon-service-a6250d6a87911f90.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/dataset-file-lock-4649bdedce9b6d42.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/diagnostic-summary.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/duckdb-service-82909b831bf006ed.min.js
@@ -308,7 +308,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/local-mcp-server/
 -rw-r--r-- root/root    opt/postman/app/resources/app/local-mcp-server_electron-bridge_ts-221324d940ec3b36.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/main-agent-onboarding-496f5e53e0079d0c.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/main-dataset-daemon-e1a2129965ef1991.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/main-dataset-daemon-ipc-handlers-c999670e3986fb7e.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/main-dataset-daemon-ipc-handlers-ebd9cea2f2614f1c.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/main-file-system-ipc-handlers-65c97bf246c16e00.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/main-file-system-watcher-backend-a9a808c0d597ffa6.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/main-file-system-watcher-ipc-handlers-a1206f745e60a88d.min.js
@@ -663,6 +663,13 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-co
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/react.md
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/typing.md
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/vue.md
+drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/
+drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/react/
+-rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/react/Button.story.tsx
+-rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/react/button.spec.ts
+drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/vue/
+-rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/vue/Button.story.ts
+-rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/templates/vue/button.spec.ts
 drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-trace/
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/skills/playwright-trace/SKILL.md
 drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-core/lib/tools/utils/
@@ -677,7 +684,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/node_modules/playwright-co
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_1password_sdk-core_nodejs_sync_recursive-common_channels_LinkableChannel_js-comm-e447f1-21414fe6e57241e2.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_circular-json_build_circular-json_node_js-c542ee3c67a43049.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman-runtime_lib_sync_recursive_package_json_-common_services_RuntimeExecutio-c42333-37ee94575fd9b9a3.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman-runtime_lib_sync_recursive_package_json_-mock-server-runtime_electron-br-a5861f-6a5da6c299ad1c14.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_postman-runtime_lib_sync_recursive_package_json_-mock-server-runtime_electron-br-a5861f-e4ededcc99798606.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/node_modules_shell-env_index_js-2b568c176a6dc2b8.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/package-resolver-from-map.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/package.json
@@ -753,7 +760,7 @@ drwxr-xr-x root/root    opt/postman/app/resources/app/tracing/
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman-ws_index_js-_e117-64d68ec2667dbbb8.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_dataset-engine-sdk_dist_client_grpc_js-72c8b0087ef815c7.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_dataset-engine-sdk_dist_index_js-361117fcc74987c5.min.js
--rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_dataset-engine-sdk_dist_pm_index_js-node_modules_lodash_isEqual_-4d887f-5fe1257a32c4df9e.min.js
+-rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_dataset-engine-sdk_dist_pm_index_js-node_modules_lodash_isEqual_-c2cd93-19df3d01cb4eda55.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_grpc-js_build_src_index_js-_3fe1-f47227934940db12.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_grpc-js_build_src_index_js-_819a-aaed207125a46783.min.js
 -rw-r--r-- root/root    opt/postman/app/resources/app/vendors-node_modules_postman_grpc-reflection-js_build_src_index_js-_51d2-82a2a3780cfddcee.min.js
