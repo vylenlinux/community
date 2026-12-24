@@ -58,21 +58,12 @@ drwxr-xr-x root/root    usr/lib/gtk-3.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/
 -rwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/im-scim.so
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.11 -> libscim-1.0.so.11.0.0
--rwxr-xr-x root/root    usr/lib/libscim-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-1.0.so -> libscim-candidates-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-1.0.so.11 -> libscim-candidates-1.0.so.11.0.0
--rwxr-xr-x root/root    usr/lib/libscim-candidates-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-kimpanel-1.0.so -> libscim-candidates-kimpanel-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-kimpanel-1.0.so.11 -> libscim-candidates-kimpanel-1.0.so.11.0.0
--rwxr-xr-x root/root    usr/lib/libscim-candidates-kimpanel-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-x11-1.0.so -> libscim-candidates-x11-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-candidates-x11-1.0.so.11 -> libscim-candidates-x11-1.0.so.11.0.0
--rwxr-xr-x root/root    usr/lib/libscim-candidates-x11-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.11.0.0
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.11 -> libscim-x11utils-1.0.so.11.0.0
--rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.11.0.0
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.11.0.1
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.11 -> libscim-1.0.so.11.0.1
+-rwxr-xr-x root/root    usr/lib/libscim-1.0.so.11.0.1
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.11.0.1
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.11 -> libscim-x11utils-1.0.so.11.0.1
+-rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.11.0.1
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim-x11utils.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim.pc
@@ -94,6 +85,9 @@ drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/FrontEnd/
 drwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/
 -rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/rawcode.so
 -rwxr-xr-x root/root    usr/lib/scim-1.0/1.5.0/IMEngine/socket.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/libscim-candidates-1.0.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/libscim-candidates-kimpanel-1.0.so
+-rwxr-xr-x root/root    usr/lib/scim-1.0/libscim-candidates-x11-1.0.so
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-helper-launcher
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-helper-manager
 -rwxr-xr-x root/root    usr/lib/scim-1.0/scim-launcher
@@ -137,6 +131,9 @@ drwxr-xr-x root/root    usr/share/locale/it/LC_MESSAGES/
 drwxr-xr-x root/root    usr/share/locale/ja/
 drwxr-xr-x root/root    usr/share/locale/ja/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/ja/LC_MESSAGES/scim.mo
+drwxr-xr-x root/root    usr/share/locale/ka/
+drwxr-xr-x root/root    usr/share/locale/ka/LC_MESSAGES/
+-rw-r--r-- root/root    usr/share/locale/ka/LC_MESSAGES/scim.mo
 drwxr-xr-x root/root    usr/share/locale/kn/
 drwxr-xr-x root/root    usr/share/locale/kn/LC_MESSAGES/
 -rw-r--r-- root/root    usr/share/locale/kn/LC_MESSAGES/scim.mo
