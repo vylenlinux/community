@@ -6,7 +6,7 @@ homepage="https://www.jetbrains.com/toolbox-app/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=jetbrains-toolbox
-version=3.10.1.90348
+version=3.10.2.90612
 release=1
 
 source="https://download.jetbrains.com/toolbox/${name}-${version}.tar.gz
