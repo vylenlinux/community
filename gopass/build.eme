@@ -1,0 +1,22 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="The slightly more awesome standard unix password manager for teams."
+homepage="https://github.com/gopasspw/gopass"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=gopass
+version=1.18.2
+release=1
+source="https://github.com/gopasspw/${name}/releases/download/v${version}/${name}-${version}.tar.gz"
+
+build() {
+    export GOFLAGS="${GOFLAGS} \
+        -buildmode=pie \
+        -trimpath \
+        -ldflags=-linkmode=external \
+        -mod=readonly \
+        -modcacherw"
+
+    make DESTDIR="${PKG}" PREFIX=/usr install
+}
