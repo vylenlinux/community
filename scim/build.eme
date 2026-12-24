@@ -8,7 +8,6 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=scim
 version=1.5.1
 release=1
-
 source="https://github.com/${name}-im/${name}/archive/${version}/${name}-${version}.tar.gz"
 
 build() {
