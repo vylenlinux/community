@@ -12,9 +12,7 @@ drwxr-xr-x root/root    usr/include/
 lrwxrwxrwx root/root    usr/include/sox.h -> sox_ng.h
 -rw-r--r-- root/root    usr/include/sox_ng.h
 drwxr-xr-x root/root    usr/lib/
-lrwxrwxrwx root/root    usr/lib/libsox.a -> libsox_ng.a
 lrwxrwxrwx root/root    usr/lib/libsox.so -> libsox_ng.so
--rw-r--r-- root/root    usr/lib/libsox_ng.a
 lrwxrwxrwx root/root    usr/lib/libsox_ng.so -> libsox_ng.so.5.0.0
 lrwxrwxrwx root/root    usr/lib/libsox_ng.so.5 -> libsox_ng.so.5.0.0
 -rwxr-xr-x root/root    usr/lib/libsox_ng.so.5.0.0
