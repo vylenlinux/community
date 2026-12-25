@@ -8,7 +8,7 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 name=python3-pyqt5
 version=5.15.12
 release=1
-source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/e7/40/1439b8ee419f40039fd2a4aaf2310ee5cab549cb2a69d81bce99f5daa9af/pyqt5-${version}.tar.gz"
+source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/p/pyqt5/pyqt5-${version}.tar.gz"
 
 build() {
     # shellcheck disable=SC2164
