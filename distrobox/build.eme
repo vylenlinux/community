@@ -6,7 +6,7 @@ homepage="https://distrobox.it"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=distrobox
-version=1.8.2.6
+version=2.0.0
 release=1
 source="https://github.com/89luca89/${name}/archive/${version}/${name}-${version}.tar.gz"
 
