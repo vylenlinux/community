@@ -6,7 +6,7 @@ homepage="https://yardoc.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=ruby-yard
-version=0.9.47
+version=0.9.49
 release=1
 source="https://rubygems.org/downloads/${name#*-}-${version}.gem"
 
