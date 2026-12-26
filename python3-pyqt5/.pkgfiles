@@ -679,9 +679,9 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/PyQt5/uic/widget-plugin
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/dbus/
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/dbus/mainloop/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/dbus/mainloop/pyqt5.abi3-x86_64-linux-gnu.so
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.12.dist-info/
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.12.dist-info/METADATA
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.12.dist-info/RECORD
+drwxr-xr-x root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.13.dist-info/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.13.dist-info/METADATA
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/pyqt5-5.15.13.dist-info/RECORD
 drwxr-xr-x root/root    usr/lib/qt5/
 drwxr-xr-x root/root    usr/lib/qt5/plugins/
 drwxr-xr-x root/root    usr/lib/qt5/plugins/PyQt5/

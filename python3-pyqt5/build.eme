@@ -6,7 +6,7 @@ homepage="https://riverbankcomputing.com/software/pyqt/intro"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=python3-pyqt5
-version=5.15.12
+version=5.15.13
 release=1
 source="${name}-${version}.tar.gz::https://files.pythonhosted.org/packages/source/p/pyqt5/pyqt5-${version}.tar.gz"
 
