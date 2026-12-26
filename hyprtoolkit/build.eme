@@ -6,7 +6,7 @@ homepage="https://github.com/hyprwm/hyprtoolkit"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=hyprtoolkit
-version=0.8.0
+version=0.9.0
 release=1
 source="https://github.com/hyprwm/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
