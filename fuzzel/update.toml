@@ -1,0 +1,6 @@
+name = "fuzzel"
+provider = "codeberg"
+
+[source]
+owner = "dnkl"
+repo = "%(name)"
