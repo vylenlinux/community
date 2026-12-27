@@ -1,0 +1,6 @@
+name = "foot"
+provider = "codeberg"
+
+[source]
+owner = "dnkl"
+repo = "%(name)"
