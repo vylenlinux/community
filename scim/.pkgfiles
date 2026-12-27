@@ -58,12 +58,12 @@ drwxr-xr-x root/root    usr/lib/gtk-3.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/
 drwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/
 -rwxr-xr-x root/root    usr/lib/gtk-3.0/3.0.0/immodules/im-scim.so
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.11.0.1
-lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.11 -> libscim-1.0.so.11.0.1
--rwxr-xr-x root/root    usr/lib/libscim-1.0.so.11.0.1
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.11.0.1
-lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.11 -> libscim-x11utils-1.0.so.11.0.1
--rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.11.0.1
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so -> libscim-1.0.so.11.0.3
+lrwxrwxrwx root/root    usr/lib/libscim-1.0.so.11 -> libscim-1.0.so.11.0.3
+-rwxr-xr-x root/root    usr/lib/libscim-1.0.so.11.0.3
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so -> libscim-x11utils-1.0.so.11.0.3
+lrwxrwxrwx root/root    usr/lib/libscim-x11utils-1.0.so.11 -> libscim-x11utils-1.0.so.11.0.3
+-rwxr-xr-x root/root    usr/lib/libscim-x11utils-1.0.so.11.0.3
 drwxr-xr-x root/root    usr/lib/pkgconfig/
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim-x11utils.pc
 -rw-r--r-- root/root    usr/lib/pkgconfig/scim.pc
