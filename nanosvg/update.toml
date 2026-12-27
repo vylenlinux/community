@@ -1,0 +1,5 @@
+name = "nanosvg"
+provider = "git"
+
+[source]
+url = "https://github.com/memononen/%(name)"

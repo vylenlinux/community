@@ -1,0 +1,26 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="Simple stupid SVG parser"
+homepage="https://github.com/memononen/nanosvg"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=nanosvg
+version=20260709+1
+release=1
+
+commit=239e102ec2c691f2902e20ace2ed36ee4a35cfe6
+source="https://github.com/memononen/${name}/archive/${commit}/${name}-${version}.tar.gz"
+
+build() {
+    cmake -S "${name}-${commit}" -B build \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        -DBUILD_SHARED_LIBS=ON \
+        -Wno-author
+
+    cmake --build build
+    DESTDIR="${PKG}" cmake --install build
+}
