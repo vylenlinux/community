@@ -1,9 +1,0 @@
-name = "netsurf"
-provider = "github"
-
-[source]
-owner = "%(name)-browser"
-repo = "%(name)"
-
-[version.normalize]
-strip_prefix = "release/"
