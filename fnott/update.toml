@@ -1,0 +1,6 @@
+name = "fnott"
+provider = "codeberg"
+
+[source]
+owner = "dnkl"
+repo = "%(name)"
