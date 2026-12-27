@@ -4,12 +4,12 @@ drwxr-xr-x root/root    usr/bin/
 drwxr-xr-x root/root    usr/lib/
 drwxr-xr-x root/root    usr/lib/python3.15/
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/
-drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/METADATA
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/RECORD
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/WHEEL
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/entry_points.txt
--rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.6.3.dist-info/top_level.txt
+drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/METADATA
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/RECORD
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/WHEEL
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/entry_points.txt
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink-8.7.0.dist-info/top_level.txt
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink/
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/__init__.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/__main__.py
@@ -119,6 +119,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/invintus.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/kick.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/kugou.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/la7tv.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/livestream.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/lnk.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/lrt.cpython-315.pyc
@@ -159,6 +160,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/sbscokr.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/showroom.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/soop.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/sport1.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/sportal.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/sportschau.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__pycache__/ssh101.cpython-315.pyc
@@ -255,6 +257,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/invintus.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/kick.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/kugou.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/la7tv.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/livestream.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/lnk.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/lrt.py
@@ -295,6 +298,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink/plugins/__py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/sbscokr.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/showroom.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/soop.py
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/sport1.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/sportal.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/sportschau.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink/plugins/ssh101.py
@@ -515,6 +519,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycach
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/constants.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/exceptions.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/main.cpython-315.pyc
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/setup_args.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/show_matchers.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/__pycache__/streamrunner.cpython-315.pyc
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/_parser.py
@@ -555,6 +560,7 @@ drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink_cli/output/_
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/output/http.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/output/player.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/py.typed
+-rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/setup_args.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/show_matchers.py
 -rw-r--r-- root/root    usr/lib/python3.15/site-packages/streamlink_cli/streamrunner.py
 drwxr-xr-x root/root    usr/lib/python3.15/site-packages/streamlink_cli/utils/
