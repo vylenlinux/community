@@ -1,12 +1,12 @@
 #!/bin/sh
 
 # shellcheck disable=SC2034
-description="a C library and a set of command-line programs for Linux providing a simple interface to inotify."
+description="A C library and a set of command-line programs for Linux providing a simple interface to inotify."
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/inotify-tools/inotify-tools"
 
 name=inotify-tools
-version=4.26.322
+version=4.26.334
 release=1
 source="https://github.com/${name}/${name}/archive/${version}/${name}-${version}.tar.gz"
 
