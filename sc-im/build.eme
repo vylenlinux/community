@@ -1,15 +1,19 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="A spreadsheet program based on SC"
 homepage="https://github.com/andmarti1424/sc-im"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=sc-im
-version=0.8.5
+version=0.8.6
 release=1
-source="$name-$version.tar.gz::https://github.com/andmarti1424/sc-im/archive/refs/tags/v$version.tar.gz"
+source="https://github.com/andmarti1424/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version/src
-	sed -i 's|prefix  = /usr/local|prefix  = /usr|g' Makefile
-	make
-	make PREFIX=$PKG/usr DESTDIR=$PKG install
+    # shellcheck disable=SC2164
+    cd "${name}-${version}/src"
+
+    make
+    make DESTDIR="${PKG}" PREFIX="${PKG}/usr" prefix=/usr install
 }
