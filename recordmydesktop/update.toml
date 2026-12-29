@@ -1,6 +1,0 @@
-name = "recordmydesktop"
-provider = "github"
-
-[source]
-owner = "Enselic"
-repo = "%(name)"
