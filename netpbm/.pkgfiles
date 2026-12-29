@@ -33,6 +33,7 @@ lrwxrwxrwx root/root    usr/bin/icontopbm -> sunicontopnm
 -rwxr-xr-x root/root    usr/bin/jbigtopnm
 -rwxr-xr-x root/root    usr/bin/jpeg2ktopam
 -rwxr-xr-x root/root    usr/bin/jpegtopnm
+-rwxr-xr-x root/root    usr/bin/jpegxltopam
 -rwxr-xr-x root/root    usr/bin/leaftoppm
 -rwxr-xr-x root/root    usr/bin/lispmtopgm
 -rwxr-xr-x root/root    usr/bin/macptopbm
@@ -114,6 +115,7 @@ lrwxrwxrwx root/root    usr/bin/pamrgbatopng -> pamtopng
 -rwxr-xr-x root/root    usr/bin/pamtohdiff
 -rwxr-xr-x root/root    usr/bin/pamtohtmltbl
 -rwxr-xr-x root/root    usr/bin/pamtojpeg2k
+-rwxr-xr-x root/root    usr/bin/pamtojpegxl
 -rwxr-xr-x root/root    usr/bin/pamtompfont
 -rwxr-xr-x root/root    usr/bin/pamtooctaveimg
 -rwxr-xr-x root/root    usr/bin/pamtopam
@@ -410,8 +412,8 @@ drwxr-xr-x root/root    usr/include/netpbm/
 -rw-r--r-- root/root    usr/include/netpbm/shhopt.h
 drwxr-xr-x root/root    usr/lib/
 lrwxrwxrwx root/root    usr/lib/libnetpbm.so -> /usr/lib/libnetpbm.so.11
-lrwxrwxrwx root/root    usr/lib/libnetpbm.so.11 -> libnetpbm.so.11.116
--rwxr-xr-x root/root    usr/lib/libnetpbm.so.11.116
+lrwxrwxrwx root/root    usr/lib/libnetpbm.so.11 -> libnetpbm.so.11.117
+-rwxr-xr-x root/root    usr/lib/libnetpbm.so.11.117
 drwxr-xr-x root/root    usr/share/
 drwxr-xr-x root/root    usr/share/netpbm/
 -rw-r--r-- root/root    usr/share/netpbm/palmcolor8.map
