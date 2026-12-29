@@ -2,5 +2,5 @@ name = "apache"
 provider = "ftp"
 
 [ftp]
-url = "https://archive.apache.org/dist/httpd/"
+url = "https://downloads.apache.org/httpd/"
 filename = "httpd-%(version).tar.bz2"

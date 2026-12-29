@@ -9,7 +9,7 @@ name=apache
 version=2.4.72
 release=1
 
-source="${name}-${version}.tar.bz2::https://archive.apache.org/dist/httpd/httpd-${version}.tar.bz2
+source="${name}-${version}.tar.bz2::https://downloads.apache.org/httpd/httpd-${version}.tar.bz2
     httpd-blfs_layout-1.patch
     hardening.conf"
 
