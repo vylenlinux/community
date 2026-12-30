@@ -6,7 +6,7 @@ homepage="https://obsproject.com/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=obs-studio
-version=33.0.3
+version=33.1.0
 release=1
 source="https://github.com/obsproject/${name}/archive/${version}/${name}-${version}.tar.gz"
 
@@ -18,9 +18,12 @@ build() {
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_INSTALL_LIBDIR=lib \
         -DCMAKE_INSTALL_LIBEXECDIR=lib \
+        \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DCMAKE_CXX_FLAGS_RELEASE="${CXXFLAGS}" \
         -DCMAKE_C_FLAGS_RELEASE="${CFLAGS}" \
+        \
         -DENABLE_AJA=OFF \
         -DENABLE_DECKLINK=OFF \
         -DENABLE_LIBFDK=ON \
@@ -28,13 +31,17 @@ build() {
         -DENABLE_PIPEWIRE=ON \
         -DENABLE_PULSEAUDIO=ON \
         -DENABLE_QSV11=OFF \
-        -DMbedTLS_DIR=/usr/lib/mbedtls3/cmake/MbedTLS \
         -DENABLE_SCRIPTING_LUA="$(emerald is-installed luajit && printf "ON" || printf "OFF")" \
         -DENABLE_VLC=OFF \
         -DENABLE_VST=OFF \
+        -DENABLE_VST3=OFF \
         -DENABLE_WAYLAND="$(emerald is-installed wayland && printf "ON" || printf "OFF")" \
         -DENABLE_WEBRTC=OFF \
+        \
+        -DMbedTLS_DIR=/usr/lib/mbedtls3/cmake/MbedTLS \
+        \
         -DOBS_VERSION_OVERRIDE="${version}" \
+        \
         -Wno-author
 
     cmake --build build
