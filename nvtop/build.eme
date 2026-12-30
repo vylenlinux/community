@@ -6,7 +6,7 @@ homepage="https://github.com/Syllo/nvtop"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=nvtop
-version=4.0.0
+version=4.1.0
 release=1
 source="https://github.com/Syllo/${name}/archive/${version}/${name}-${version}.tar.gz"
 
@@ -14,10 +14,12 @@ build() {
     cmake -S "${name}-${version}" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DCMAKE_BUILD_TYPE=Release \
+        \
         -DAMDGPU_SUPPORT=ON \
         -DINTEL_SUPPORT=ON \
         -DMSM_SUPPORT=OFF \
         -DNVIDIA_SUPPORT=ON \
+        \
         -Wno-author
 
     cmake --build build
