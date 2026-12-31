@@ -6,12 +6,12 @@ homepage="http://www.linuxprinting.org/foomatic.html"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=foomatic-db-engine
-version=4.0.13
+version=4.1.0
 release=1
 
-commit=e4e7b9cd28ba160428f82bc5234559d1f50e5c42
+commit=99bbd904b49f89afa9a4d70f9b1bdd50e8ef708d
 
-source="${name}-${version}.tar.gz::https://github.com/OpenPrinting/${name}/archive/${commit}.tar.gz
+source="https://github.com/OpenPrinting/${name}/archive/${commit}/${name}-${version}.tar.gz
     defaultspooler"
 
 build() {
@@ -30,10 +30,6 @@ build() {
 
     # preset default spooler
     install -Dm644 "${SRC}/defaultspooler" -t "${PKG}/etc/foomatic/"
-
-    # add some docs
-    install -Dm644 USAGE -t "${PKG}/usr/share/doc/${name}/"
-    install -Dm644 README -t "${PKG}/usr/share/doc/${name}/"
 
     # cleanup
     rm -r "${PKG}/usr/lib/perl5"
