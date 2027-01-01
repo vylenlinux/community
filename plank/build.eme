@@ -6,7 +6,7 @@ homepage="https://plankreloaded.org/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=plank
-version=0.11.179
+version=0.11.180
 release=1
 source="https://github.com/zquestz/plank-reloaded/archive/${version}/${name}-${version}.tar.gz"
 
