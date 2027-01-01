@@ -84,6 +84,7 @@ drwxr-xr-x root/root    usr/include/glaze/core/
 -rw-r--r-- root/root    usr/include/glaze/core/custom_meta.hpp
 -rw-r--r-- root/root    usr/include/glaze/core/error_category.hpp
 -rw-r--r-- root/root    usr/include/glaze/core/feature_test.hpp
+-rw-r--r-- root/root    usr/include/glaze/core/filesystem_path.hpp
 -rw-r--r-- root/root    usr/include/glaze/core/format_str.hpp
 -rw-r--r-- root/root    usr/include/glaze/core/istream_buffer.hpp
 -rw-r--r-- root/root    usr/include/glaze/core/manage.hpp
@@ -215,6 +216,7 @@ drwxr-xr-x root/root    usr/include/glaze/reflection/
 -rw-r--r-- root/root    usr/include/glaze/reflection/to_tuple.hpp
 drwxr-xr-x root/root    usr/include/glaze/rpc/
 -rw-r--r-- root/root    usr/include/glaze/rpc/jsonrpc_registry_impl.hpp
+-rw-r--r-- root/root    usr/include/glaze/rpc/read_and_commit.hpp
 -rw-r--r-- root/root    usr/include/glaze/rpc/registry.hpp
 drwxr-xr-x root/root    usr/include/glaze/rpc/repe/
 -rw-r--r-- root/root    usr/include/glaze/rpc/repe/buffer.hpp
