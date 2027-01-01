@@ -1,16 +1,22 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
 description="Wallpaper setting utility for X"
 homepage="https://github.com/stoeckmann/xwallpaper"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=xwallpaper
-version=0.7.6
+version=0.7.7
 release=1
-source="https://github.com/stoeckmann/$name/archive/v$version/$name-v$version.tar.gz"
+source="https://github.com/stoeckmann/${name}/archive/v${version}/${name}-${version}.tar.gz"
 
 build() {
-	cd $name-$version
-	./autogen.sh
-	./configure --prefix=/usr
-	make
-	make DESTDIR=$PKG install
+    # shellcheck disable=SC2164
+    cd "${name}-${version}"
+
+    ./autogen.sh
+    ./configure --prefix=/usr
+
+    make
+    make DESTDIR="${PKG}" install
 }
