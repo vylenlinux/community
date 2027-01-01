@@ -1,0 +1,9 @@
+name = "deadbeef"
+provider = "github"
+
+[source]
+owner = "%(name)-player"
+repo = "%(name)"
+
+[version.filter]
+exclude = ['.*-RC.*']

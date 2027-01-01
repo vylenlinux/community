@@ -1,0 +1,54 @@
+#!/bin/sh
+
+# shellcheck disable=SC2034
+description="A GTK+ audio player for GNU/Linux"
+homepage="https://deadbeef.sourceforge.io/"
+maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
+
+name=deadbeef
+version=1.11.0
+release=1
+source="https://downloads.sourceforge.net/${name}/${name}-${version}.tar.bz2"
+
+build() {
+    export CC=clang
+    export CXX=clang++
+    export PKG_CONFIG_PATH="/usr/lib/ffmpeg6/pkgconfig/:${PKG_CONFIG_PATH}"
+
+    vylen-meson "${name}-${version}" build \
+		-Ddefault_library=shared \
+		-Dstaticlink=false \
+		-Dportable=false \
+		-Dlibmad=disabled \
+		-Dgtk2=disabled \
+		-Dadplug=disabled \
+		-Dcoreaudio=disabled \
+		-Ddumb=disabled \
+		-Dalac=disabled \
+		-Dffap=disabled \
+		-Dgme=disabled \
+		-Dmms=disabled \
+		-Dmono2stereo=disabled \
+		-Dpsf=disabled \
+		-Drgscanner=disabled \
+		-Dshn=disabled \
+		-Dsid=disabled \
+		-Dsndfile=disabled \
+		-Dsoundtouch=disabled \
+		-Dsrc=disabled \
+		-Dtta=disabled \
+		-Dvfs_zip=disabled \
+		-Dvtx=disabled \
+		-Dwildmidi=disabled \
+		-Dwma=disabled \
+		-Dalsa=enabled \
+		-Dvorbis=enabled \
+		-Dflac=enabled \
+		-Dffmpeg=enabled \
+		-Dgtk3=enabled \
+		-Dvfs_curl=enabled \
+		-Dm3u=enabled
+
+	meson compile -C build
+	DESTDIR="${PKG}" meson install --no-rebuild -C build
+}
