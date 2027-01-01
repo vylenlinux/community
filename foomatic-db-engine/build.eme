@@ -7,11 +7,11 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=foomatic-db-engine
 version=4.1.0
-release=1
+release=2
 
-commit=99bbd904b49f89afa9a4d70f9b1bdd50e8ef708d
+commit=259528ec631a97c09ad270b1ff44aeb56178ec0d
 
-source="https://github.com/OpenPrinting/${name}/archive/${commit}/${name}-${version}.tar.gz
+source="https://github.com/OpenPrinting/${name}/archive/${commit}/${name}-${commit}.tar.gz
     defaultspooler"
 
 build() {
