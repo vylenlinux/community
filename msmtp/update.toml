@@ -1,5 +1,6 @@
 name = "msmtp"
-provider = "repology"
+provider = "ftp"
 
-[source]
-package = "msmtp"
+[ftp]
+url = "https://marlam.de/%(name)/download/"
+filename = "%(name)-%(version).tar.xz"

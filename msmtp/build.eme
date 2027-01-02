@@ -6,7 +6,7 @@ homepage="https://marlam.de/msmtp/"
 maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 
 name=msmtp
-version=1.8.34
+version=1.8.35
 release=1
 source="https://marlam.de/${name}/releases/${name}-${version}.tar.xz"
 
@@ -16,7 +16,7 @@ build() {
 
     ./configure \
         --prefix=/usr \
-        --with-tls=openssl
+        --with-tls=gnutls
 
     make
     make DESTDIR="${PKG}" install
