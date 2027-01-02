@@ -6,17 +6,21 @@ maintainer="Vylen Linux Team <wonkru-dev@proton.me>"
 homepage="https://github.com/AyuGram/AyuGramDesktop"
 
 name=ayugram-desktop
-version=7.2.9
+version=7.6.0
 release=1
 source="${name}-${version}.tar.gz::https://github.com/AyuGram/AyuGramDesktop/releases/download/v${version}/AyuGramDesktop-${version}-full.tar.gz"
 
 build() {
     cmake -S "AyuGramDesktop-${version}-full" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
-        -DCMAKE_BUILD_TYPE=None \
+        \
+        -DCMAKE_BUILD_TYPE=Release \
+        \
         -DTDESKTOP_API_ID=2040 \
         -DTDESKTOP_API_HASH=b18441a1ff607e10a989891a5462e627 \
+        \
         -DDESKTOP_APP_DISABLE_AUTOUPDATE=True \
+        \
         -Wno-author
 
     cmake --build build
