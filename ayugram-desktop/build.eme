@@ -13,6 +13,7 @@ source="${name}-${version}.tar.gz::https://github.com/AyuGram/AyuGramDesktop/rel
 build() {
     cmake -S "AyuGramDesktop-${version}-full" -B build -G Ninja \
         -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBEXECDIR=lib \
         \
         -DCMAKE_BUILD_TYPE=Release \
         \
